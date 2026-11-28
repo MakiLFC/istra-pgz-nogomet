@@ -1,0 +1,52 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 13
+domacin: HNK Lovran
+gost: HNK Goranin
+rezultat: 1:5
+stadion_datum: OPATIJA, OPATIJA, 28.11.2026. 14:00
+suci: Gabrijel Flegar, Igor Bahun, Nikola Rukavina. Delegat: Bono Pavić.
+---
+# Prepisano iz snimke zaslona od 28.11.2026. Broja gledatelja u zapisniku nema.
+# Mateo Srok u 51. minuti: lopta pred vratima, gol iz jedanaesterca.
+
+[domacin]
+1 | Mykhailo Metreveli | vratar
+2 | Dominik Mohorovičić
+5 | Tino Staraj
+6 | Tin Sanković | 46' izlazak
+7 | Ivano Pavinčić
+8 | Mateo Srok | (C), 51' gol
+11 | Patrik Vidmar | 77' izlazak
+13 | David Radan
+17 | Mateo Mandić
+19 | Vito Sandalj | 62' izlazak
+24 | Leo Dennis Schneider | 56' izlazak
+
+[domacin pricuva]
+9 | Mauro Štefan | 56' ulazak
+15 | Matej Jergović | 77' ulazak
+16 | Lovro Kostić | 62' ulazak
+21 | Toni Periša | 46' ulazak
+
+[gost]
+1 | Karlo Bliznac | vratar
+2 | Darin Brajdić
+4 | Kristijan Frlan | 46' izlazak
+5 | Dario Mikešić
+7 | Matija Markovčić | 85' gol
+8 | Borna Janeš | 63' gol, 84' izlazak
+9 | Antonio Frlan | 5' gol, 47' gol
+10 | Branimir Brelih
+14 | Anton Lalić | 79' izlazak
+16 | Tin Tadej | 71' izlazak
+22 | Alen Dedić | (C)
+
+[gost pricuva]
+12 | Adriano Đukić | vratar
+11 | Fran Petrušanec Pečar | 46' ulazak, 67' gol
+13 | Mario Krištof | 84' ulazak
+19 | Ivan Tomić | 71' ulazak
+20 | Rene Cvijanović
+21 | Ivano Pelko | 79' ulazak
+23 | Mirza Čavkić
