@@ -2374,7 +2374,7 @@ Andrej pročitao na Semaforu i upisan je poslom "Termin u bazu" uz
 odgoda "da". Za ostale zaostale utakmice 1. ŽNL (Vrbovsko - Zamet,
 Rab - Draga, Omladinac - Rikard Benčić) Semafor 25.11. NEMA termina, pa
 u bazi stoje kao ODG. bez datuma. Za Turbinu i Stari grad vidi stavku
-iznad. Kad se koja odigra ili dobije termin, ispravi ovu stavku.
+iznad. Zamet - Rab (13. kolo, 29.11.2026.) također je odgođena, bez termina. Kad se koja odigra ili dobije termin, ispravi ovu stavku.
 
 **NEHAJ - PAZINKA-PAZIN, 15. KOLO 3. NL ZAPAD, ODGOĐENA.** Zakazana za
 subotu 28.11.2026. u 13:30 u Senju, odgođena zbog orkanske bure u Senju
