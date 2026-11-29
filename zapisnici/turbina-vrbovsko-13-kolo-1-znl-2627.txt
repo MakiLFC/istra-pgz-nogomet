@@ -1,0 +1,50 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 13
+domacin: NK Turbina
+gost: NK Vrbovsko
+rezultat: 2:2
+stadion_datum: GRADSKI STADION, CRIKVENICA, 29.11.2026. 14:00
+suci: Nikola Rukavina, Robi Kezele, Luka Gržinčić. Delegat: Goran Jelenčić.
+---
+# Prepisano iz snimke zaslona od 29.11.2026. Broja gledatelja u zapisniku nema.
+# Denis Dukađin (Vrbovsko) u 60. minuti: crveni karton, bez žutog prije njega.
+
+[domacin]
+32 | Matija Manestar | vratar
+2 | Mateo Bruketa
+5 | Marin Rončević | 60' zuti
+7 | Danijel Leoni | 70' izlazak
+8 | Ivan Šušnja
+9 | Mihael Ažić | 70' izlazak
+11 | Marin Ribarić
+13 | Aleksandar Velkoski | 52' gol
+16 | Jan Jurman | 78' izlazak
+25 | Marin Car
+97 | Hrvoje Cvitković | (C), 63' izlazak
+
+[domacin pricuva]
+1 | Dario Dotlo | vratar
+10 | Adam Rubčić | 63' ulazak, 90+2' gol
+21 | Angelo Miletić | 70' ulazak, 88' zuti
+22 | Moreno Maretić
+33 | Toni Rončević
+59 | Branimir Dragičević | 78' ulazak
+99 | Luka Sirić | 70' ulazak
+
+[gost]
+12 | Kristijan Dragović | vratar
+2 | Ivan Barko
+5 | Mihael Jardas | (C), 40' zuti
+7 | Mate Cindrić | 64' zuti
+8 | Patrik Poljak | 12' gol, 18' gol
+9 | Ozren Mrvoš
+10 | Denis Dukađin | 60' crveni
+13 | Fran Vukelja | 8' izlazak
+14 | Mateo Vukelja | 35' zuti
+20 | Živko Blagojević
+21 | Aleksandar Ivošević
+
+[gost pricuva]
+19 | Dušan Maravić
+22 | Igor Cindrić | 8' ulazak
