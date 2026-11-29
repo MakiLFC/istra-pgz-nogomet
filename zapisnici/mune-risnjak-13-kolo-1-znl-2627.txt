@@ -1,0 +1,46 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 13
+domacin: NK Mune
+gost: NK Risnjak
+rezultat: 2:3
+stadion_datum: CRIKVENA DRAGA, MUNE, 29.11.2026. 13:30
+gledatelja: 29
+suci: Marin Rožman, Milan Kukuljan, David Mirić. Delegat: Damir Keser.
+---
+# Prepisano iz snimke zaslona od 29.11.2026.
+
+[domacin]
+1 | Filip Arapović | vratar
+2 | Tin Bubnić
+6 | Ivan Šop
+7 | Patrik Bonicioli | (C)
+8 | Dino Alinčić | 63' izlazak
+9 | Jurica Juranović | 66' zuti
+10 | Alen Smolić | 63' zuti
+14 | Filip Seršić | 46' izlazak
+15 | Antonio Džaja | 79' gol
+17 | Karlo Šneler | 82' gol
+30 | Borna Dujmović
+
+[domacin pricuva]
+3 | Fran Ivan Brguljan | 46' ulazak
+4 | Mateo Šepić | 63' ulazak
+5 | Matija Juranović
+16 | Dario Kosmić
+
+[gost]
+1 | Filip Rakas | vratar
+4 | Dino Magaš | (C)
+5 | Dorijan Bašić
+10 | Luka Marković | 53' gol, 63' zuti
+11 | Karlo Rupe | 16' gol
+14 | Adrian Godeša
+18 | Adrijan Javor
+19 | Matija Turk | 79' izlazak
+20 | Karlo Veseli | 24' gol, 49' zuti
+21 | Damijan Raukar
+22 | Mihael Malnar
+
+[gost pricuva]
+15 | Bartol Bašić | 79' ulazak

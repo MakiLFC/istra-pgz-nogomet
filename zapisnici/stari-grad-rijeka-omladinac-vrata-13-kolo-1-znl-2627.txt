@@ -1,0 +1,52 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 13
+domacin: NK Stari grad Rijeka
+gost: NK Omladinac Vrata
+rezultat: 3:1
+stadion_datum: SRC BELVEDER, RIJEKA, 29.11.2026. 13:30
+gledatelja: 30
+suci: Marko Ban, Igor Bahun, Zoran Martinović. Delegat: Tihomir Tomić.
+---
+# Prepisano iz snimke zaslona od 29.11.2026.
+
+[domacin]
+12 | Leon Negovetić | vratar
+5 | Marin Baković | 28' gol, 41' gol
+6 | David Babić
+7 | Dino Mandić | 51' zuti
+8 | Ivan Baričević | 9' zuti
+10 | Marin Bakula | (C), 54' zuti, 63' izlazak
+11 | Antonio Lukanović | 46' izlazak
+13 | Mateo Pendić
+14 | Damjan Francetić | 81' izlazak
+16 | Luka Majetić | 37' zuti
+18 | Sanel Kuši | 80' gol
+
+[domacin pricuva]
+2 | Amed Clever Verduguez Via
+3 | Dino Gračić | 46' ulazak
+4 | Matej Ivošević
+15 | David Hasanović
+17 | Rene Gržić | 81' ulazak
+19 | Paulo Kružić | 63' ulazak
+
+[gost]
+1 | Leo Lucić | vratar
+2 | Dominik Razmilić | 84' izlazak
+3 | Niko Kumir
+4 | Petar Bitanga
+5 | Frano Mihelić | 39' zuti, 79' izlazak
+7 | Zorko Tomljenović | 55' gol
+8 | Saša Kauzlarić
+9 | Mateo Tomić | (C)
+10 | Andrej Purković | 67' izlazak
+14 | Franco Vukić
+16 | Damjan Rački
+
+[gost pricuva]
+11 | Diego Žic | 67' ulazak
+13 | Ramesh Tamang | 79' ulazak
+15 | Franko Mandić
+17 | Paolo Đurić
+18 | Luka Mandić | 84' ulazak
