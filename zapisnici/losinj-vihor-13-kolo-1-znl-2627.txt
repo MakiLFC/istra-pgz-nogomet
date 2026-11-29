@@ -1,0 +1,51 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 13
+domacin: NK Lošinj
+gost: NK Vihor (B)
+rezultat: 7:0
+stadion_datum: ČIKAT, MALI LOŠINJ, 29.11.2026. 14:00
+gledatelja: 50
+suci: Tomislav Frlan, Gabriel Rusich, Ivan Golić. Delegat: Dorijan Valenčić.
+---
+# Prepisano iz snimke zaslona od 29.11.2026.
+
+[domacin]
+1 | Domagoj Stupičić | vratar
+3 | Dantes Benvin | 72' gol
+4 | Tin Gršković
+5 | Karlo Francišković
+10 | Kevin Kalanj | 4' gol, 35' gol, 51' gol, 62' gol, 73' izlazak
+15 | Antonio Bujačić | 70' izlazak
+17 | Antonio Matić | 59' izlazak
+21 | Slaven Slobodan Jovanović | 59' izlazak
+24 | Vitorio Antoninić | (C), 59' gol, 70' izlazak
+25 | Adam Pahljina Hernandez
+27 | Gabriel Maružin | 70' gol
+
+[domacin pricuva]
+12 | Edi Milković | vratar
+2 | Edi Matešić | 59' ulazak
+6 | Nikola Dlaka | 70' ulazak
+20 | Noa Margeta | 70' ulazak
+29 | Šimun Simić | 59' ulazak
+91 | Adrian Gardijan
+93 | Filip Zovko | 73' ulazak
+
+[gost]
+1 | Muamer Avdić | vratar, 63' izlazak
+3 | Ante Žunić
+6 | Hrvoje Pilčić
+7 | Edi Begaj
+9 | Matej Brlošić
+10 | Mazen Sharbini
+14 | Nikola Seršić | 63' izlazak
+15 | Mihael Radić | (C)
+16 | Leo Juras | 81' izlazak
+18 | Adnan Husić
+21 | Filip Sablić
+
+[gost pricuva]
+12 | Luka Tomljenović | vratar, 63' ulazak
+2 | Eldin Huskić | 81' ulazak
+22 | Roko Ferenčić | 63' ulazak
