@@ -2411,6 +2411,16 @@ zbog iste bure bile obustavljene. Obje stoje u bazi kao odgođene bez
 novog termina (ODG.). Kad dobiju termin ili se odigraju, ovu stavku
 obriši.
 
+**DAMIR BURŠIĆ VIŠE NIJE TRENER SMOLJANACA SLOBODE.** Andrej je
+02.12.2026. poslao objavu IstraSporta (istrasport.eu): klub iz
+Svetvinčenta i dosadašnji trener prve momčadi sporazumno su završili
+suradnju, mirno i zajedničkim dogovorom, nakon jesenskog dijela
+prvenstva. Smije se napisati (pravilo 5, uz Andrejevu izričitu riječ),
+i to U PRVOM SLJEDEĆEM ČLANKU O 4. NL, jednom rečenicom. Buršić je kao
+trener Smoljanaca stajao i u zapisniku 13. kola, 28.11.2026., pa je
+rastanak nakon toga. Nasljednik nije poznat i ne pogađa se. Kad to uđe u
+tekst, ovu stavku obriši.
+
 **Nakon objavljenog pregleda ide provjera promjena u ljestvicama.** Posao
 "Preračunaj ljestvice", radnja `promjene`, s upisanim brojem kola. Ispiše
 komu je u tom kolu narastao broj golova ili kartona i provjeri zbroj
