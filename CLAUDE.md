@@ -2373,8 +2373,12 @@ je nova objava kluba (Andrej poslao 04.12.2026.); upisan je poslom
 Turbina - Stari grad Rijeka (12. kolo) u nedjelju 6.12.2026. u 13:30 u
 Crikvenici; oba termina stoje u bazi uz oznaku odgode. Bez termina, u bazi
 kao ODG.: Vrbovsko - Zamet, Rab - Draga, Omladinac Vrata - Rikard Benčić i
-Zamet - Rab (13. kolo). Kad se koja odigra ili dobije termin, ispravi ovu
-stavku.
+Zamet - Rab (13. kolo). Ni glasnik ih ne zakazuje: Glasnik 14 (1. ŽNL)
+ima tablicu "RASPORED ZAOSTALIH UTAKMICA" i u njoj su samo Rab - Goranin
+i Turbina - Stari grad Rijeka (provjereno poslom "Glasnik saveza"
+04.12.2026.). U 2. ŽNL Glasnik 12 za Gomirje - Goranka piše samo
+"odgođena", bez termina. Kad se koja odigra ili dobije termin, ispravi
+ovu stavku.
 
 **NEHAJ - PAZINKA-PAZIN I KRALJEVICA - JADRAN-POREČ, 15. KOLO 3. NL
 ZAPAD, ODGOĐENE ZBOG ORKANSKE BURE (28.11.2026.).** Obje se igraju u
