@@ -108,6 +108,11 @@ promijeni, mora stići pisanim putem od HNS-a.
     sada u bazi. Odigrana utakmica se ne okreće, jer bi joj postave
     ostale na krivoj strani, a odbija se i kad u istom kolu već postoji
     obrnut par. Čuva `test_termin_u_bazu.py`.
+    ZAMKA, 04.12.2026.: radnja `provjeri` BEZ ijednog novog podatka PADNE
+    ("Nije zadano ništa novo") i Andreju stigne e-pošta o grešci; tako je
+    odjednom palo jedanaest pokretanja. Kad se želi samo PROČITATI termin
+    iz baze, zada se očekivani datum i vrijeme uz `provjeri`: ispis kaže
+    "sada: ..." i "ništa se ne mijenja", a ništa se ne upisuje.
   - `.github/workflows/preimenuj.yml` ("Preimenuj igrača") samo ručno:
     zamijeni ime igrača u postavama, strijelcima i rang-listama, kroz
     sve sezone. Postoji od 13.11.2026., jer se igrač u bazi prepoznaje
@@ -2357,34 +2362,31 @@ Ta je utakmica i dalje odgođena, bez novog termina (u bazi ODG.). Pregled
 odigra, ovu stavku obriši.
 
 **TURBINA - STARI GRAD RIJEKA, 12. KOLO 1. ŽNL PGŽ, ODGOĐENA.** Zakazana
-za nedjelju 22.11.2026. u 14:00 u Crikvenici. Prema objavi NK Turbina
-Tribalj na Facebooku (Andrej poslao 25.11.2026.), odgođena je zbog
-vremenskih neprilika NAKON ŠTO JE SUDAČKI TROJAC IZAŠAO NA TEREN, a novi
-termin "trebao bi biti 6.12.2026.". To je najava kluba, ne potvrda HNS-a,
-i bez sata. U bazi zasad stoji odgođena bez datuma (ODG.). Kad termin
-potvrdi Semafor ili glasnik, upiše se poslom "Termin u bazu" uz
-odgoda "da". U tekstovima se smije napisati da je utakmica odgođena zbog
-vremenskih neprilika, jer to piše klub; datum 6.12. samo kao očekivani
-("trebala bi se igrati"), dok ga HNS ne potvrdi. Kad se odigra, ovu
-stavku obriši.
+za nedjelju 22.11.2026., odgođena zbog vremenskih neprilika nakon što je
+sudački trojac izašao na teren (objava NK Turbina Tribalj). Novi termin
+NEDJELJA 6.12.2026. U 13:30 na Gradskom stadionu u Crikvenici potvrdila
+je nova objava kluba (Andrej poslao 04.12.2026.); upisan je poslom
+"Termin u bazu" uz odgoda "da". Kad se odigra, ovu stavku obriši.
 
-**ZAOSTALE UTAKMICE 1. ŽNL PGŽ, STANJE 25.11.2026.** Rab - Goranin
-(4. kolo) igra se u subotu 5.12.2026. u 13:00 na Blatu u Rabu; termin je
-Andrej pročitao na Semaforu i upisan je poslom "Termin u bazu" uz
-odgoda "da". Za ostale zaostale utakmice 1. ŽNL (Vrbovsko - Zamet,
-Rab - Draga, Omladinac - Rikard Benčić) Semafor 25.11. NEMA termina, pa
-u bazi stoje kao ODG. bez datuma. Za Turbinu i Stari grad vidi stavku
-iznad. Zamet - Rab (13. kolo, 29.11.2026.) također je odgođena, bez termina. Kad se koja odigra ili dobije termin, ispravi ovu stavku.
+**ZAOSTALE UTAKMICE 1. ŽNL PGŽ, STANJE 04.12.2026.** Rab - Goranin
+(4. kolo) igra se u subotu 5.12.2026. u 13:00 na Blatu u Rabu, a
+Turbina - Stari grad Rijeka (12. kolo) u nedjelju 6.12.2026. u 13:30 u
+Crikvenici; oba termina stoje u bazi uz oznaku odgode. Bez termina, u bazi
+kao ODG.: Vrbovsko - Zamet, Rab - Draga, Omladinac Vrata - Rikard Benčić i
+Zamet - Rab (13. kolo). Kad se koja odigra ili dobije termin, ispravi ovu
+stavku.
 
-**NEHAJ - PAZINKA-PAZIN, 15. KOLO 3. NL ZAPAD, ODGOĐENA.** Zakazana za
-subotu 28.11.2026. u 13:30 u Senju, odgođena zbog orkanske bure u Senju
-(Andrej, 28.11.2026.). Dogovorom klubova igra se TJEDAN DANA PRIJE
-POČETKA PROLJETNOG DIJELA PRVENSTVA. Kad se bude uvozio proljetni
-raspored, toj utakmici treba upisati termin poslom "Termin u bazu" uz
-odgoda "da" (datum je tjedan prije 16. kola), i to tek kad ga potvrdi
-Semafor ili glasnik. U bazi zasad stoji odgođena bez datuma (ODG.).
-Kraljevica - Jadran-Poreč iz istog kola također je odgođena zbog
-orkanske bure (Andrej, 28.11.2026.), a novi termin nije poznat. Kad se koja odigra, ovu stavku ispravi.
+**NEHAJ - PAZINKA-PAZIN I KRALJEVICA - JADRAN-POREČ, 15. KOLO 3. NL
+ZAPAD, ODGOĐENE ZBOG ORKANSKE BURE (28.11.2026.).** Obje se igraju u
+SUBOTU 20.02.2027. U 14:30, tjedan dana prije nastavka prvenstva: Nehaj -
+Pazinka-Pazin u Senju, Kraljevica - Jadran-Poreč na Minti. Termine je
+Andrej pročitao na Semaforu 04.12.2026. i upisani su poslom "Termin u
+bazu" uz odgoda "da". Kad se odigraju, ovu stavku obriši.
+
+**ZAOSTALE UTAKMICE 3. NL ZAPAD 5.12.2026.** Lokomotiva - Banjole (5. kolo)
+u 13:00 na Kantridi i OŠK Omišalj - Vinodol (9. kolo) u 13:30 na Pušći.
+Termini stoje u bazi, a potvrdile su ih i objave klubova. Kad se odigraju,
+ovu stavku obriši.
 
 **GLASNIK 3. NL ZAPAD IZDAJE HNS SREDIŠTE RIJEKA, NE NS PGŽ.** Na nspgz.hr
 ga nema, pa ga posao "Glasnik saveza" s popisa ne nalazi. Objavljuje se
