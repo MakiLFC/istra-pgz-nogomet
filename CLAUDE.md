@@ -2411,15 +2411,24 @@ zbog iste bure bile obustavljene. Obje stoje u bazi kao odgođene bez
 novog termina (ODG.). Kad dobiju termin ili se odigraju, ovu stavku
 obriši.
 
-**DAMIR BURŠIĆ VIŠE NIJE TRENER SMOLJANACA SLOBODE.** Andrej je
-02.12.2026. poslao objavu IstraSporta (istrasport.eu): klub iz
-Svetvinčenta i dosadašnji trener prve momčadi sporazumno su završili
-suradnju, mirno i zajedničkim dogovorom, nakon jesenskog dijela
-prvenstva. Smije se napisati (pravilo 5, uz Andrejevu izričitu riječ),
-i to U PRVOM SLJEDEĆEM ČLANKU O 4. NL, jednom rečenicom. Buršić je kao
-trener Smoljanaca stajao i u zapisniku 13. kola, 28.11.2026., pa je
-rastanak nakon toga. Nasljednik nije poznat i ne pogađa se. Kad to uđe u
-tekst, ovu stavku obriši.
+**VIJESTI IZVAN BAZE, ZA ZIMSKE ČLANKE O 4. NL.** Zimi se pišu članci o
+prijelaznom roku (predložak i slike su u `alati/transferi/`), pa Andrej
+usput šalje objave klubova i portala. Sve ispod je od njega izričito, pa
+se smije napisati (pravilo 5). Svaka stavka se briše kad uđe u tekst.
+Nasljednici, odredišta i iznosi se NIKAD ne pogađaju; piše se samo ono
+što u objavi stoji.
+
+- DAMIR BURŠIĆ VIŠE NIJE TRENER SMOLJANACA SLOBODE. Objava IstraSporta
+  (istrasport.eu), Andrej poslao 02.12.2026.: klub iz Svetvinčenta i
+  dosadašnji trener prve momčadi sporazumno su završili suradnju, mirno i
+  zajedničkim dogovorom, nakon jesenskog dijela prvenstva. Buršić je kao
+  trener Smoljanaca stajao i u zapisniku 13. kola, 28.11.2026., pa je
+  rastanak nakon toga. Nasljednik nije poznat.
+- LEON ČIČAK ODLAZI IZ UMAGA-CC UMAGO. Objava samog kluba na Facebooku,
+  Andrej poslao 04.12.2026.: vratar odlazi nakon razdoblja u kojem je
+  branio boje kluba, uz zahvalu i poruku da su mu vrata kluba uvijek
+  otvorena. Novi klub nije naveden. Kod nas stoji u zapisniku 11. kola
+  (Ližnjan - Umag), s brojem 30, kao vratar.
 
 **Nakon objavljenog pregleda ide provjera promjena u ljestvicama.** Posao
 "Preračunaj ljestvice", radnja `promjene`, s upisanim brojem kola. Ispiše
