@@ -2409,13 +2409,39 @@ proljeće. Glasnik 14 (19.11.2026.): Karlo Josipović (Lokomotiva),
 isključen u 13. kolu nakon dva žuta, kažnjen je jednom utakmicom, koju
 je odradio u 14. kolu na Pušći.
 
-**DVIJE ODGODE U 13. KOLU 4. NL, ZBOG ORKANSKE BURE.** Andrejeva uputa od
-28.11.2026., pa se smije napisati (pravilo 5, iznimka uz njegovu izričitu
-riječ). Borac (Ba) - Rječina odgođen je zbog orkanske bure na Krasici, a
-Štinjan - Cres zato što Cres nije mogao otputovati: trajektne linije su
-zbog iste bure bile obustavljene. Obje stoje u bazi kao odgođene bez
-novog termina (ODG.). Kad dobiju termin ili se odigraju, ovu stavku
-obriši.
+**ZAOSTALE UTAKMICE 4. NL NS RIJEKA, TERMINI UPISANI 04.12.2026.** Andrej
+je poslao snimke zaslona Semafora za 6., 11. i 13. kolo, pa su svi novi
+termini upisani poslom "Termin u bazu" uz odgoda "da". Stranica im zato
+piše ODG. i novi termin.
+
+```
+6. kolo    Cres - Mladost Fazana    05.12.2026. 13:15   Dari, Cres
+11. kolo   Borac (Ba) - Zminj       27.02.2027. 15:00   Krasica
+13. kolo   Stinjan - Cres           27.02.2027. 15:00   Fortin, Stinjan
+13. kolo   Borac (Ba) - Rjecina     30.03.2027. 17:00   Krasica
+```
+
+Tri stvari uz taj upis:
+
+- NIJEDNA NIJE PROMAKLA. Provjera istog dana (posao "Preračunaj
+  ljestvice", radnja `provjeri`) kaže: 78 utakmica u bazi, 74 s
+  rezultatom. Dakle neodigrane su točno ove četiri. To je jeftina
+  kočnica i radi se svaki put kad se nabraja što je zaostalo, umjesto
+  da se nabraja napamet.
+- CRES - MLADOST FAŽANA JE U BAZI STAJAO NA 13:30, a Semafor pokazuje
+  13:15, pa je vrijeme ispravljeno. Termin koji je jednom upisan ne
+  znači da se nije promijenio.
+- ŠTINJAN - CRES SE VRAĆA NA FORTIN. Prije odgode bio je premješten na
+  SRC Valkane u Pulu, jer je Fortin bio poplavljen, i tako je stajao u
+  bazi. Novi termin ga vraća kući, pa se o Valkanama u tekstovima više
+  ne piše.
+
+Obje odgode 13. kola bile su zbog orkanske bure, i to se smije napisati
+(Andrejeva uputa od 28.11.2026., iznimka od pravila 5): Borac (Ba) -
+Rječina zbog bure na Krasici, a Štinjan - Cres zato što Cres nije mogao
+otputovati, jer su trajektne linije zbog iste bure bile obustavljene.
+
+Kad se koja utakmica odigra, njezin redak se briše iz ovog popisa.
 
 **VIJESTI IZVAN BAZE, ZA ZIMSKE ČLANKE O 4. NL.** Zimi se pišu članci o
 prijelaznom roku (predložak i slike su u `alati/transferi/`), pa Andrej
