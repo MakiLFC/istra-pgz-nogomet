@@ -3859,6 +3859,43 @@
           "rezultat": "4:0"
         }
       ]
+    },
+    {
+      "dat": "zaostale-5-6-prosinca-2627",
+      "ime": "najava-zaostale-5-6-prosinca-2627",
+      "stil": "redovi",
+      "naslov": "Zaostale",
+      "naslovKurziv": "utakmice",
+      "oznaka": "4. NL · 1. ŽNL · 3. NL · sezona 2026/27",
+      "datum": "SUB 5.12. i NED 6.12.2026.",
+      "sat": "Najava zaostalih utakmica",
+      "utakmice": [
+        {
+          "d": "Cres",
+          "g": "Mladost Fažana",
+          "termin": "SUB 13:30"
+        },
+        {
+          "d": "Rab",
+          "g": "Goranin",
+          "termin": "SUB 13:00"
+        },
+        {
+          "d": "Lokomotiva",
+          "g": "Banjole",
+          "termin": "SUB 13:00"
+        },
+        {
+          "d": "OŠK Omišalj",
+          "g": "Vinodol",
+          "termin": "SUB 13:30"
+        },
+        {
+          "d": "Turbina",
+          "g": "Stari grad Rijeka",
+          "termin": "NED 13:30"
+        }
+      ]
     }
   ]
 }
