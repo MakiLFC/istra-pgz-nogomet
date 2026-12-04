@@ -2497,6 +2497,10 @@ Praktične posljedice:
   u poslu "Članak u bazu".
 - Izmjene koda i stranice nisu nečije; svaka sesija radi sve što treba.
   Dijele se SAMO tekstovi i objave po ligama.
+- IZNIMKA 04.12.2026., na Andrejevu uputu: najavu svih zaostalih
+  utakmica 5. i 6. prosinca, UKLJUČUJUĆI Cres - Mladost Fažana iz 4. NL,
+  napisala je glavna sesija (`clanci/najava-zaostale-5-6-prosinca-2627.txt`).
+  Sesija za 4. NL tu utakmicu zato ne najavljuje posebno.
 
 ## Stil rada s korisnikom
 
