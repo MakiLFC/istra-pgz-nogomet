@@ -3903,7 +3903,7 @@
       "stil": "redovi",
       "naslov": "Zaostale",
       "naslovKurziv": "utakmice",
-      "oznaka": "4. NL · 3. NL · sezona 2026/27",
+      "oznaka": "4. NL · 1. ŽNL · 3. NL · sezona 2026/27",
       "datum": "SUB 5.12.2026.",
       "sat": "Rezultati zaostalih utakmica",
       "utakmice": [
@@ -3912,6 +3912,12 @@
           "g": "Mladost Fažana",
           "termin": "SUB 13:15",
           "rezultat": "2:1"
+        },
+        {
+          "d": "Rab",
+          "g": "Goranin",
+          "termin": "SUB 13:00",
+          "rezultat": "1:2"
         },
         {
           "d": "Lokomotiva",
