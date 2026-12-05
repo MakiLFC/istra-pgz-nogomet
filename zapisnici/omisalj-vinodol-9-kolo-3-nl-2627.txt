@@ -1,0 +1,59 @@
+natjecanje: 3. NL Zapad
+sezona: 2026/27
+kolo: 9
+domacin: NK OŠK Omišalj
+gost: NK Vinodol
+rezultat: 1:0
+stadion_datum: PUŠĆA, OMIŠALJ, 05.12.2026. 13:30
+gledatelja: 110
+suci: Sandro Milićković, Igor Bahun, Noa Perušić. Delegat: Zoran Suzanić.
+---
+# Prepisano iz snimke zaslona od 05.12.2026.
+# Luka Filipović (Vinodol) izašao je u 63., a žuti karton ima u 76. minuti,
+# dakle dobio ga je nakon izlaska. Prepisano kako stoji na Semaforu.
+
+[domacin]
+23 | Leo Margan | vratar
+4 | Bruno Požega
+5 | Sanin Muminović
+10 | Mateo Ostović | 42' gol, 78' izlazak
+14 | Karlo Milinović
+15 | David Rožajac
+17 | Luka Štimac
+20 | Patrik Gundić | 80' izlazak
+29 | Luka Mijić | 47' zuti, 64' izlazak
+34 | Marko Miculinić | (C)
+49 | Andrija Belina
+
+[domacin pricuva]
+12 | Igor Herman | vratar
+6 | Mateo Vukelić
+9 | Matteo Pavković | 80' ulazak
+19 | Sanjin Grbac
+30 | Paolo Lenac | 64' ulazak
+70 | Dino Tatarević
+90 | Niko Maksić | 78' ulazak
+
+[gost]
+99 | Matija Ugrinović | vratar
+4 | Tin Lagumdžija
+5 | Domagoj Barac | 62' zuti
+8 | Antonio Mazzarolli
+11 | Luka Filipović | (C), 63' izlazak, 76' zuti
+18 | Marcelo Suden
+19 | Ennio Travaglia
+21 | Gabriel Proleta | 80' izlazak
+22 | Sebastijan Antić
+27 | Maro Peričić | 80' izlazak
+77 | Noah Ugrinović | 63' izlazak
+
+[gost pricuva]
+10 | Deni Rubčić | 63' ulazak
+14 | Badara Seck | 80' ulazak
+17 | Sven Ratković
+20 | Ivo Humberto Kreusch Junior
+23 | Din Pozderac | 63' ulazak
+24 | David Butorac | 80' ulazak
+25 | Filip Škoro
+50 | Filip Butorac
+91 | Adriano Šmit

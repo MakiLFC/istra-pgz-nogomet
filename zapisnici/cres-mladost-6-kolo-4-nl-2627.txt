@@ -1,0 +1,54 @@
+natjecanje: 4. NL NS Rijeka
+sezona: 2026/27
+kolo: 6
+domacin: NK Cres
+gost: NK Mladost Fažana
+rezultat: 2:1
+stadion_datum: DARI, CRES, 05.12.2026. 13:15
+suci: Marin Rožman, Hrvoje Perkov, Andre Olajoš. Delegat: Davor Vukelić.
+---
+# Prepisano iz snimke zaslona od 05.12.2026. Broja gledatelja u zapisniku nema.
+# Željko Tomić u 35. minuti: lopta pred vratima, gol iz jedanaesterca.
+# Teo Filipović (Mladost): žuti karton, minuta je na snimci odrezana na
+# rubu ekrana u svim kadrovima, pa je upisan bez minute.
+
+[domacin]
+12 | Dino Curać | vratar
+2 | Filip Budimir | 90+2' izlazak
+3 | Val Krešić
+5 | Ivan Francetić
+8 | Emir Slomić
+9 | Boško Babić | 89' izlazak
+10 | Patrik Tarabocchia | 85' zuti
+11 | Filip Fumić
+14 | Karlo Zubović | (C), 62' izlazak
+16 | Željko Tomić | 35' gol, 46' izlazak
+17 | Demis Seo Salihović | 37' gol
+
+[domacin pricuva]
+1 | Jan Jokić | vratar
+7 | Antonio Rubčić | 46' ulazak
+13 | Dean Dodik | 90+2' ulazak
+18 | Adam Kolega | 89' ulazak
+19 | Vito Crnković | 62' ulazak
+21 | Sead Slomić
+
+[gost]
+12 | Luka Šteko | vratar
+2 | Jan Lazarević
+4 | Toni Nišević | (C), 86' zuti
+10 | Edi Butković
+11 | Luka Špelić | 40' zuti, 78' izlazak
+13 | Ugo Šuran | 9' gol, 46' izlazak
+16 | Marin Sić
+18 | Noel Radolović
+21 | Teo Filipović | zuti
+22 | Rocco Rakovac
+23 | Goran Urošević | 67' izlazak
+
+[gost pricuva]
+5 | Marin Ristić
+9 | Danial Adrović | 46' ulazak
+15 | Duje Bravar
+19 | Luka Miškulin | 67' ulazak, 73' zuti
+24 | Almir Halilović | 78' ulazak
