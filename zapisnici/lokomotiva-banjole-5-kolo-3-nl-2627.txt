@@ -1,0 +1,58 @@
+natjecanje: 3. NL Zapad
+sezona: 2026/27
+kolo: 5
+domacin: NK Lokomotiva (R)
+gost: NK Banjole
+rezultat: 0:5
+stadion_datum: STADION KANTRIDA, RIJEKA, 05.12.2026. 13:00
+gledatelja: 50
+suci: Luka Milković, Marko Tićak, Luka Mravić. Delegat: Denis Šturman.
+---
+# Prepisano iz snimke zaslona od 05.12.2026.
+
+[domacin]
+30 | Giuliano Popović | vratar, (C)
+10 | Frano Ivančić | 67' izlazak
+14 | Antonio Pejanović
+15 | Lukas Ujčić | 67' izlazak
+16 | Loren Pichler | 51' zuti
+17 | Mateo Monjac
+19 | Nino Mohorovičić
+20 | Vanja Malinić | 31' zuti
+22 | Dino Bradarić | 67' izlazak
+23 | Edin Junuzović | 67' izlazak
+28 | Marin Grujević | 72' izlazak
+
+[domacin pricuva]
+58 | Carlo Berković | vratar
+2 | Luka Tamarut | 72' ulazak
+4 | Andre Franković
+5 | Ronan Hibšer
+7 | Roko Kuvač | 67' ulazak
+11 | Ermin Bašić | 67' ulazak
+18 | Dominik Fuštar | 67' ulazak
+27 | Marko Dejanović | 67' ulazak
+
+[gost]
+12 | Damir Daić | vratar
+2 | Venas Džanić | 2' zuti, 75' izlazak
+4 | Sandi Mofardin | 10' gol
+5 | Martin Sivonjić | 75' izlazak
+7 | Anel Salihović | (C)
+9 | Ahmed Durmo | 81' gol, 88' gol
+10 | Paolo Matteoni | 82' izlazak
+11 | Stefan Stojanović | 57' gol, 84' izlazak
+21 | Ivan Giljanović | 15' gol
+23 | Robert Raković | 84' izlazak
+88 | Filip Rosić
+
+[gost pricuva]
+1 | Marco Delfar | vratar
+3 | Muhamed Durmo | 75' ulazak
+14 | Luka Krznarić
+16 | Benjamin Čoban Skoko
+17 | Dominik Frank | 84' ulazak
+18 | Sebastian Mržljak
+19 | Stefano Matteoni | 82' ulazak
+20 | Luka Radonić | 75' ulazak
+99 | Matija Paulović | 84' ulazak
