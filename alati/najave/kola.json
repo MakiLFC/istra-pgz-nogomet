@@ -3896,6 +3896,36 @@
           "termin": "NED 13:30"
         }
       ]
+    },
+    {
+      "dat": "zaostale-5-prosinca-pregled",
+      "ime": "pregled-zaostale-5-prosinca-2627",
+      "stil": "redovi",
+      "naslov": "Zaostale",
+      "naslovKurziv": "utakmice",
+      "oznaka": "4. NL · 3. NL · sezona 2026/27",
+      "datum": "SUB 5.12.2026.",
+      "sat": "Rezultati zaostalih utakmica",
+      "utakmice": [
+        {
+          "d": "Cres",
+          "g": "Mladost Fažana",
+          "termin": "SUB 13:15",
+          "rezultat": "2:1"
+        },
+        {
+          "d": "Lokomotiva",
+          "g": "Banjole",
+          "termin": "SUB 13:00",
+          "rezultat": "0:5"
+        },
+        {
+          "d": "OŠK Omišalj",
+          "g": "Vinodol",
+          "termin": "SUB 13:30",
+          "rezultat": "1:0"
+        }
+      ]
     }
   ]
 }
