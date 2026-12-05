@@ -2368,10 +2368,10 @@ NEDJELJA 6.12.2026. U 13:30 na Gradskom stadionu u Crikvenici potvrdila
 je nova objava kluba (Andrej poslao 04.12.2026.); upisan je poslom
 "Termin u bazu" uz odgoda "da". Kad se odigra, ovu stavku obriši.
 
-**ZAOSTALE UTAKMICE 1. ŽNL PGŽ, STANJE 04.12.2026.** Rab - Goranin
-(4. kolo) igra se u subotu 5.12.2026. u 13:00 na Blatu u Rabu, a
-Turbina - Stari grad Rijeka (12. kolo) u nedjelju 6.12.2026. u 13:30 u
-Crikvenici; oba termina stoje u bazi uz oznaku odgode. Bez termina, u bazi
+**ZAOSTALE UTAKMICE 1. ŽNL PGŽ, STANJE 05.12.2026.** Rab - Goranin
+(4. kolo) odigrana je 5.12.2026., 1:2, i Goranin je s 31 bodom jesenski
+prvak. Turbina - Stari grad Rijeka (12. kolo) igra se u nedjelju
+6.12.2026. u 13:30 u Crikvenici; termin stoji u bazi uz oznaku odgode. Bez termina, u bazi
 kao ODG.: Vrbovsko - Zamet, Rab - Draga, Omladinac Vrata - Rikard Benčić i
 Zamet - Rab (13. kolo). Ni glasnik ih ne zakazuje: Glasnik 14 (1. ŽNL)
 ima tablicu "RASPORED ZAOSTALIH UTAKMICA" i u njoj su samo Rab - Goranin
@@ -2386,11 +2386,6 @@ SUBOTU 20.02.2027. U 14:30, tjedan dana prije nastavka prvenstva: Nehaj -
 Pazinka-Pazin u Senju, Kraljevica - Jadran-Poreč na Minti. Termine je
 Andrej pročitao na Semaforu 04.12.2026. i upisani su poslom "Termin u
 bazu" uz odgoda "da". Kad se odigraju, ovu stavku obriši.
-
-**ZAOSTALE UTAKMICE 3. NL ZAPAD 5.12.2026.** Lokomotiva - Banjole (5. kolo)
-u 13:00 na Kantridi i OŠK Omišalj - Vinodol (9. kolo) u 13:30 na Pušći.
-Termini stoje u bazi, a potvrdile su ih i objave klubova. Kad se odigraju,
-ovu stavku obriši.
 
 **GLASNIK 3. NL ZAPAD IZDAJE HNS SREDIŠTE RIJEKA, NE NS PGŽ.** Na nspgz.hr
 ga nema, pa ga posao "Glasnik saveza" s popisa ne nalazi. Objavljuje se
@@ -2415,7 +2410,6 @@ termini upisani poslom "Termin u bazu" uz odgoda "da". Stranica im zato
 piše ODG. i novi termin.
 
 ```
-6. kolo    Cres - Mladost Fazana    05.12.2026. 13:15   Dari, Cres
 11. kolo   Borac (Ba) - Zminj       27.02.2027. 15:00   Krasica
 13. kolo   Stinjan - Cres           27.02.2027. 15:00   Fortin, Stinjan
 13. kolo   Borac (Ba) - Rjecina     30.03.2027. 17:00   Krasica
