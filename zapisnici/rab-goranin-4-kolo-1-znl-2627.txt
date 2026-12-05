@@ -1,0 +1,54 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 4
+domacin: NK Rab
+gost: HNK Goranin
+rezultat: 1:2
+stadion_datum: BLATO, RAB, 05.12.2026. 13:00
+suci: Dorian Klarić, Fran Tomičić, Luka Gržinčić. Delegat: Bono Pavić.
+---
+# Prepisano iz snimke zaslona od 05.12.2026. Broja gledatelja u zapisniku nema.
+# Luka Grce (Rab) u 90. minuti: crveni karton, bez žutog prije njega.
+# Ime "Nenad Buza- Vidas" prepisano je točno kako stoji na Semaforu.
+
+[domacin]
+1 | Marko Ivče | vratar
+3 | Luka Dumenčić | 46' izlazak
+4 | Luka Grce | 90' crveni
+5 | Niko Španjol | 77' zuti
+6 | Karlo Gorup | 82' izlazak
+7 | Niko Šanić
+8 | Bruno Ivić | (C)
+10 | Marin Macolić | 63' izlazak
+14 | Antonio Dokupil | 39' zuti, 51' gol, 73' izlazak
+22 | Josip Krstinić | 90+5' zuti
+23 | Antonio Belobrajdić
+
+[domacin pricuva]
+18 | Niko Dumičić | vratar
+13 | Lovro Beg
+19 | Filip Subašić | 63' ulazak
+20 | Ivan Pećarina | 46' ulazak
+24 | Nenad Buza- Vidas | 82' ulazak
+26 | Franko Fafanđel | 73' ulazak
+
+[gost]
+1 | Karlo Bliznac | vratar
+2 | Darin Brajdić | 35' zuti
+5 | Dario Mikešić
+7 | Matija Markovčić
+8 | Borna Janeš | 60' gol
+9 | Antonio Frlan | 17' gol, 90+2' izlazak
+10 | Branimir Brelih | 90' izlazak
+11 | Fran Petrušanec Pečar | 90' izlazak
+16 | Tin Tadej | 46' izlazak
+18 | Dominik Brajdić
+22 | Alen Dedić | (C), 90' zuti
+
+[gost pricuva]
+12 | Adriano Đukić | vratar
+4 | Kristijan Frlan | 90' ulazak
+13 | Mario Krištof
+19 | Ivan Tomić | 46' ulazak
+20 | Rene Cvijanović | 90+2' ulazak
+21 | Ivano Pelko | 90' ulazak
