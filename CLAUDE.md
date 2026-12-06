@@ -2361,17 +2361,11 @@ Ta je utakmica i dalje odgođena, bez novog termina (u bazi ODG.). Pregled
 (Andrejeva formulacija). Kad Gomirje - Goranka dobije termin ili se
 odigra, ovu stavku obriši.
 
-**TURBINA - STARI GRAD RIJEKA, 12. KOLO 1. ŽNL PGŽ, ODGOĐENA.** Zakazana
-za nedjelju 22.11.2026., odgođena zbog vremenskih neprilika nakon što je
-sudački trojac izašao na teren (objava NK Turbina Tribalj). Novi termin
-NEDJELJA 6.12.2026. U 13:30 na Gradskom stadionu u Crikvenici potvrdila
-je nova objava kluba (Andrej poslao 04.12.2026.); upisan je poslom
-"Termin u bazu" uz odgoda "da". Kad se odigra, ovu stavku obriši.
-
 **ZAOSTALE UTAKMICE 1. ŽNL PGŽ, STANJE 05.12.2026.** Rab - Goranin
 (4. kolo) odigrana je 5.12.2026., 1:2, i Goranin je s 31 bodom jesenski
-prvak. Turbina - Stari grad Rijeka (12. kolo) igra se u nedjelju
-6.12.2026. u 13:30 u Crikvenici; termin stoji u bazi uz oznaku odgode. Bez termina, u bazi
+prvak. Turbina - Stari grad Rijeka (12. kolo) odigrana je 6.12.2026., 2:1, a
+Stari grad je od 28. minute igrao s dvojicom manje (Bakula i Kuši
+isključeni). Članak o njoj Andrej nije tražio. Bez termina, u bazi
 kao ODG.: Vrbovsko - Zamet, Rab - Draga, Omladinac Vrata - Rikard Benčić i
 Zamet - Rab (13. kolo). Ni glasnik ih ne zakazuje: Glasnik 14 (1. ŽNL)
 ima tablicu "RASPORED ZAOSTALIH UTAKMICA" i u njoj su samo Rab - Goranin
