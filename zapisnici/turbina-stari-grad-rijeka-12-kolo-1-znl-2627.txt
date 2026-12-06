@@ -1,0 +1,55 @@
+natjecanje: 1. ŽNL PGŽ
+sezona: 2026/27
+kolo: 12
+domacin: NK Turbina
+gost: NK Stari grad Rijeka
+rezultat: 2:1
+stadion_datum: GRADSKI STADION, CRIKVENICA, 06.12.2026. 13:30
+gledatelja: 50
+suci: Gabriel Rusich, Luka Gržinčić, Bojan Sobol. Delegat: Saša Vranješ.
+---
+# Prepisano iz snimaka zaslona od 06.12.2026.
+# Marin Bakula i Sanel Kuši (Stari grad) u 28. minuti: crveni karton,
+# obojica bez žutog prije njega.
+
+[domacin]
+32 | Matija Manestar | vratar
+2 | Mateo Bruketa | 74' zuti
+3 | Jan Jurman
+5 | Marin Rončević
+7 | Danijel Leoni | 60' izlazak
+8 | Ivan Šušnja | 37' zuti
+9 | Mihael Ažić | 88' izlazak
+11 | Marin Ribarić | 24' gol, 89' izlazak
+13 | Aleksandar Velkoski | 60' izlazak
+24 | Hrvoje Cvitković | 8' gol, 60' izlazak
+25 | Marin Car | (C)
+
+[domacin pricuva]
+1 | Ivan Murn | vratar
+10 | Adam Rubčić | 60' ulazak, 85' zuti
+19 | Branimir Dragičević
+20 | Angelo Miletić | 60' ulazak
+21 | Luka Sirić | 60' ulazak, 81' zuti
+22 | Moreno Maretić | 89' ulazak
+23 | Toni Rončević | 88' ulazak
+
+[gost]
+1 | Davor Božić | vratar
+4 | Neven Karajković | 82' izlazak
+5 | Marin Baković | 64' zuti, 67' izlazak
+7 | Dino Mandić
+8 | Ivan Baričević
+9 | Jakov Aščić | 3' zuti, 10' gol, 82' izlazak
+10 | Marin Bakula | (C), 28' crveni
+11 | Antonio Lukanović | 58' zuti
+13 | Mateo Pendić
+14 | Damjan Francetić | 58' izlazak
+18 | Sanel Kuši | 28' crveni
+
+[gost pricuva]
+2 | Matej Ivošević | 82' ulazak
+3 | Dino Gračić | 82' ulazak
+15 | Osman Jusufović
+16 | Leo Bajčić | 58' ulazak
+19 | Paulo Kružić | 67' ulazak
