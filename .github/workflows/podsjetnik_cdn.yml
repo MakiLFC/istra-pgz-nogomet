@@ -1,0 +1,84 @@
+# Podsjetnik: vratiti uključeni CDN paket na Vercelu.
+#
+# ČEMU SLUŽI
+# 12.12.2026. je Vercel javio da je projekt prešao uključeni paket Flat
+# Rate CDN (milijun zahtjeva mjesečno) i da od 19.12.2026. prelazi na
+# veći, koji stoji 20 dolara mjesečno više. Uzrok je nađen i ispravljen
+# 13.12.2026. (poveznice se više ne skidaju unaprijed, vidi CLAUDE.md),
+# ali se zakazani prelazak nije dao otkazati: u prozoru Configure je
+# uključeni paket bio zaključan, uz poruku "Recent CDN usage exceeds
+# this capacity".
+#
+# Mogućnost se otvori tek kad potrošnja padne, a promjena vrijedi od
+# sljedećeg obračunskog ciklusa (ciklus počinje 19. u mjesecu). Ako se
+# to zaboravi, 20 dolara mjesečno teče dalje bez potrebe. Zato ovaj
+# posao otvori issue na GitHubu, pa o tome stigne e-pošta.
+#
+# KAD SE JAVLJA: 21.12.2026., 05.01.2027. i 15.01.2027., ujutro.
+# GitHubov cron zna kasniti jedan do tri sata, što ovdje ne smeta.
+#
+# KAD JE POSAO OBAVLJEN, OVU DATOTEKU OBRIŠI. Dotad se sam gasi nakon
+# 01.02.2027., da se dogodine ne javlja bez razloga.
+
+name: "Podsjetnik: CDN paket"
+
+on:
+  schedule:
+    - cron: "0 8 21 12 *"
+    - cron: "0 8 5 1 *"
+    - cron: "0 8 15 1 *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  podsjetnik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Je li podsjetnik još aktualan
+        id: rok
+        run: |
+          if [ "$(date +%Y%m%d)" -ge 20270201 ]; then
+            echo "Rok je prošao, ne javljam ništa. Obriši ovu datoteku."
+            echo "javi=ne" >> "$GITHUB_OUTPUT"
+          else
+            echo "javi=da" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Otvori podsjetnik
+        if: steps.rok.outputs.javi == 'da'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > podsjetnik.txt <<'TXT'
+          Provjeri može li se na Vercelu vratiti uključeni CDN paket.
+
+          KAMO: vercel.com, tim MakiLFC, Settings, Billing, pa odjeljak
+          Flat Rate CDN, gumb Configure.
+
+          ŠTO GLEDAŠ: je li kružić uz "Included" (1M CDN Requests, 1 TB
+          Data Transfer) postao aktivan. Dok je potrošnja visoka, on je
+          zaključan i uz njega piše "Recent CDN usage exceeds this
+          capacity".
+
+          AKO JE AKTIVAN: odaberi ga i potvrdi. Promjena vrijedi od
+          sljedećeg obračunskog ciklusa, dakle od 19. u mjesecu, i time
+          doplata od 20 dolara mjesečno prestaje.
+
+          AKO JOŠ NIJE: pogledaj u Observability koliko je CDN zahtjeva
+          u zadnjih 12 sati. Treba biti ispod otprilike 17 tisuća, što
+          je oko 33 tisuće dnevno. Ako je više, javi Claudeu, jer onda
+          nešto još troši.
+
+          Pozadina cijelog slučaja stoji u CLAUDE.md, odjeljak o četvrtom
+          ograničenju, CDN zahtjevima.
+
+          Kad je posao obavljen, obriši .github/workflows/podsjetnik_cdn.yml
+          i ovaj issue zatvori.
+          TXT
+          gh issue create \
+            --title "Vercel: vratiti uključeni CDN paket ($(date +%d.%m.%Y.))" \
+            --body-file podsjetnik.txt
