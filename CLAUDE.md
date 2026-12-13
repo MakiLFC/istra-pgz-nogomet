@@ -1942,12 +1942,39 @@ cijelu. Stranica utakmice ima tridesetak imena igrača u postavama, pa
 jedno otvaranje povuče tridesetak stranica igrača koje nitko nije
 tražio. Isto rade rezultati na naslovnici i tablica na stranici lige.
 
-Napravljeno 13.12.2026.: `prefetch={false}` na svih 29 poveznica u
-`app/` i `components/`, osim šest u `Navigacija.tsx` i `Podnozje.tsx`,
-gdje je riječ o stalnim poveznicama koje se ponavljaju na svakoj
-stranici. Jedina posljedica je da se klik otvori djelić sekunde
-sporije. Napomena zašto je tako stoji u `PoveznicaIgraca.tsx` i
-`PoveznicaKluba.tsx`, da se ne vrati natrag.
+Napravljeno 13.12.2026.: `prefetch={false}` na SVAKOJ poveznici u
+`app/` i `components/`, njih 35. Jedina posljedica je da se klik otvori
+djelić sekunde sporije. Napomena zašto je tako stoji u
+`PoveznicaIgraca.tsx` i `PoveznicaKluba.tsx`, da se ne vrati natrag.
+
+NAVIGACIJA I PODNOŽJE SU ISPRVA BILI IZUZETI, i to je bila greška.
+Mišljenje je bilo da je šest stalnih poveznica zanemarivo. Raščlamba po
+rutama istog dana pokazala je suprotno, i to aritmetički:
+
+```
+/liga/[slug]   4,3 tis.   navigacija nudi cetiri lige
+/novosti       1,0 tis.   navigacija
+/kontakt       534        podnozje
+/impresum      527        podnozje
+```
+
+Impresum i kontakt imaju gotovo jednak broj, a njih nitko ne otvara
+petsto puta u pola dana: to su poveznice koje se skidaju same. Ako
+novosti dolaze iz navigacije jednom po otvaranju, u tih 12 sati je bilo
+oko tisuću otvaranja, pa četiri lige daju oko četiri tisuće, a stoji
+4,3. Dakle navigacija i podnožje sami su radili oko 5,4 tisuće od 20
+tisuća zahtjeva.
+
+Pouka: poveznica koja stoji na SVAKOJ stranici nije zanemariva nego
+najskuplja, jer se množi s brojem otvaranja. Kad se broji potrošnja,
+gleda se koliko se puta nešto pojavi, ne koliko ih ima na popisu.
+
+ROBOTI NISU BILI UZROK. Raščlamba po user agentu pokazala je da
+imenovani roboti (SportsAPIResearchBot 254, RiverBot 114) rade ispod
+dva posto. Zabrana u `robots.txt` zato nije napravljena. Pazi i na to
+da se po user agentu ne smije zaključivati o botovima napamet: vrh
+liste je "Chrome 145 na Windowsima" s 11 tisuća, ali tu istu oznaku
+dijele svi takvi posjetitelji, pa to nije jedan posjetitelj.
 
 Tri stvari koje piše Vercelova stranica, a treba ih znati:
 
