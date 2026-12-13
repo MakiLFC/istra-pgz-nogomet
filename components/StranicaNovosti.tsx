@@ -66,7 +66,7 @@ export default async function StranicaNovosti({
 
         {/* filtar po ligama */}
         <div className="flex flex-wrap gap-1.5 pb-5" style={{ borderBottom: "1px solid var(--line)" }}>
-          <Link
+          <Link prefetch={false}
             href={adresaNovosti()}
             className="font-sans px-3 py-1.5 text-xs font-medium"
             style={
@@ -78,7 +78,7 @@ export default async function StranicaNovosti({
             Sve
           </Link>
           {LIGE.map((l) => (
-            <Link
+            <Link prefetch={false}
               key={l.slug}
               href={adresaNovosti(l.slug)}
               className="font-sans px-3 py-1.5 text-xs font-medium"

@@ -155,7 +155,7 @@ export default async function Home() {
                   <p className="oznaka-sekcije">Novosti</p>
                   <h2 className="font-display mt-1.5 text-2xl uppercase">Najnovije</h2>
                 </div>
-                <Link
+                <Link prefetch={false}
                   href="/novosti"
                   className="font-sans text-sm font-medium hover:opacity-70"
                   style={{ color: "var(--pitch)" }}
@@ -237,7 +237,7 @@ export default async function Home() {
                       {liga.naziv}
                     </h2>
                   </div>
-                  <Link
+                  <Link prefetch={false}
                     href={`/liga/${liga.slug}`}
                     className="font-sans text-sm font-medium hover:opacity-70"
                     style={{ color: "var(--pitch)" }}
@@ -275,7 +275,7 @@ export default async function Home() {
                   // ima žuti okvir, samo više nije jedini koji vodi dalje.
                   return (
                     <Otkrivanje key={u.id} kasnjenje={idx * 45}>
-                    <Link
+                    <Link prefetch={false}
                       href={`/utakmica/${slugUtakmice(u)}`}
                       className="flex items-center gap-3 bg-white px-4 py-3 transition-opacity hover:opacity-80"
                       style={{
@@ -299,7 +299,7 @@ export default async function Home() {
                   <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                     {sljedece.utakmice.map((u, idx) => (
                       <Otkrivanje key={u.id} kasnjenje={idx * 45}>
-                        <Link
+                        <Link prefetch={false}
                           href={`/utakmica/${slugUtakmice(u)}`}
                           className="flex items-center gap-3 px-4 py-3 transition-opacity hover:opacity-80"
                           style={{

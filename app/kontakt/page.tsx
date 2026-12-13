@@ -78,7 +78,7 @@ export default function StranicaKontakt() {
           style={{ borderTop: "1px solid var(--line)", color: "var(--ink-muted)" }}
         >
           Podaci o izdavaču nalaze se u{" "}
-          <Link href="/impresum" className="underline" style={{ color: "var(--pitch)" }}>
+          <Link prefetch={false} href="/impresum" className="underline" style={{ color: "var(--pitch)" }}>
             impresumu
           </Link>
           .

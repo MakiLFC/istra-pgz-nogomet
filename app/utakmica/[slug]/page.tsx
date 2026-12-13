@@ -145,7 +145,7 @@ export default async function StranicaUtakmice({
 
       <main className="mx-auto max-w-3xl px-6 py-14">
         {adresaKola && (
-          <Link
+          <Link prefetch={false}
             href={adresaKola}
             className="font-sans text-xs font-medium hover:underline"
             style={{ color: "var(--pitch)" }}
@@ -318,14 +318,14 @@ export default async function StranicaUtakmice({
               className="mt-10 flex flex-wrap gap-x-5 gap-y-2 pt-5 font-sans text-sm"
               style={{ borderTop: "1px solid var(--line)" }}
             >
-              <Link
+              <Link prefetch={false}
                 href={`/klub/${kljucKluba(u.domacin)}`}
                 className="font-medium hover:underline"
                 style={{ color: "var(--pitch)" }}
               >
                 {u.domacin} →
               </Link>
-              <Link
+              <Link prefetch={false}
                 href={`/klub/${kljucKluba(u.gost)}`}
                 className="font-medium hover:underline"
                 style={{ color: "var(--pitch)" }}
@@ -333,7 +333,7 @@ export default async function StranicaUtakmice({
                 {u.gost} →
               </Link>
               {adresaKola && (
-                <Link
+                <Link prefetch={false}
                   href={adresaKola}
                   className="font-medium hover:underline"
                   style={{ color: "var(--pitch)" }}
@@ -342,7 +342,7 @@ export default async function StranicaUtakmice({
                 </Link>
               )}
               {clanakKola && (
-                <Link
+                <Link prefetch={false}
                   href={`/novosti/${clanakKola.slug}`}
                   className="font-medium hover:underline"
                   style={{ color: "var(--pitch)" }}

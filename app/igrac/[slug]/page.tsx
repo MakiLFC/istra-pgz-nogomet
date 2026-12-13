@@ -138,7 +138,7 @@ function RedakNastupa({ n }: { n: NastupIgraca }) {
       className="flex flex-wrap items-baseline gap-x-3 gap-y-1 bg-white px-4 py-3"
       style={{ border: "1px solid var(--line)" }}
     >
-      <Link
+      <Link prefetch={false}
         href={`/utakmica/${slugUtakmice(u)}`}
         className="w-16 shrink-0 font-mono text-[11px] hover:underline"
         style={{ color: "var(--ink-muted)" }}

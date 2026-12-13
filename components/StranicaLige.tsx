@@ -176,7 +176,7 @@ export default async function StranicaLige({
               {sveSezone.map((s) => {
                 const aktivno = s === odabranaSezona;
                 return (
-                  <Link
+                  <Link prefetch={false}
                     key={s}
                     href={adresaLige(slug, { sezona: s === tekucaSezona ? null : s })}
                     className="font-mono px-2.5 py-1 text-xs font-medium"
@@ -222,7 +222,7 @@ export default async function StranicaLige({
                   {svaKola.map((k) => {
                     const aktivno = k === odabranoKolo;
                     return (
-                      <Link
+                      <Link prefetch={false}
                         key={k}
                         href={adresaLige(slug, { kolo: k, sezona: sezonaZaAdresu })}
                         className="font-mono px-3 py-1.5 text-sm font-medium"
@@ -378,7 +378,7 @@ export default async function StranicaLige({
                           {/* Vlastita adresa utakmice, da se zapisnik može
                               podijeliti poveznicom. */}
                           <p className="mt-3">
-                            <Link
+                            <Link prefetch={false}
                               href={`/utakmica/${slugUtakmice(u)}`}
                               className="font-sans text-sm font-medium hover:underline"
                               style={{ color: "var(--oxide)" }}
@@ -453,7 +453,7 @@ export default async function StranicaLige({
                 <section style={{ background: "var(--paper)", border: "1px solid var(--line)" }}>
                   <div className="flex items-baseline justify-between gap-2 px-3 py-2" style={{ background: "var(--pitch)", color: "var(--chalk)" }}>
                     <h3 className="font-display text-sm uppercase tracking-wide">Novosti lige</h3>
-                    <Link href={adresaNovosti(liga.slug)} className="font-sans text-[11px] hover:underline">sve →</Link>
+                    <Link prefetch={false} href={adresaNovosti(liga.slug)} className="font-sans text-[11px] hover:underline">sve →</Link>
                   </div>
                   <div className="space-y-2 p-2">
                     {clanciLige.map((c) => (
