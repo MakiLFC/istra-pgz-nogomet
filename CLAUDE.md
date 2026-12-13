@@ -1909,6 +1909,63 @@ Pouka je ista kao i dosad: prvo se pogleda raščlamba, pa se mijenja ono
 što stvarno troši. Da se krenulo po prvoj sumnji, preselile bi se slike
 i riješio jedan posto problema.
 
+**Vercel ima i ČETVRTO ograničenje: CDN zahtjeve.** 12.12.2026. je
+stigla obavijest da je tim prešao paket Flat Rate CDN, pa od 19.12.
+prelazi na veći, koji stoji 20 dolara mjesečno više. Andrej je 13.12.
+rekao da taj trošak ne želi.
+
+Ovo se NE MIJEŠA s prijašnja tri. Deployment Storage troši gradnja,
+Fluid Active CPU troši renderiranje, Supabaseov egress troši baza, a
+ovo broji koliko datoteka CDN posluži. Svako ima svoj lijek.
+
+Paketi, s Vercelove stranice `vercel.com/docs/pricing/flat-rate-cdn`:
+
+```
+uz Pro, bez doplate    1 mil. zahtjeva    1 TB prijenosa
+20 USD mjesecno       10 mil. zahtjeva   50 TB
+100 USD mjesecno      50 mil. zahtjeva   50 TB
+300 USD mjesecno     150 mil. zahtjeva   50 TB
+```
+
+Milijun mjesečno je oko 33 tisuće dnevno, a pojedini dan smije biti i
+viši bez doplate. Naše stanje 13.12.2026.: 20 tisuća zahtjeva u 12
+sati, dakle oko 40 tisuća dnevno i 1,4 milijuna u ciklusu. Prijenos je
+12,7 GB od 1 TB, dakle na jedan posto, pa je prešao SAMO broj zahtjeva.
+
+Prosjek od 9 KB po zahtjevu bio je ključ: toliko su veliki komadići
+stranica, ne slike.
+
+UZROK, NAĐEN U KODU: UNAPRIJEDNO SKIDANJE STRANICA. Next svaku
+poveznicu koja se pojavi na ekranu skine u pozadini, da bi klik bio
+trenutačan, a kako su sve naše rute gotove unaprijed (`●`), skine je
+cijelu. Stranica utakmice ima tridesetak imena igrača u postavama, pa
+jedno otvaranje povuče tridesetak stranica igrača koje nitko nije
+tražio. Isto rade rezultati na naslovnici i tablica na stranici lige.
+
+Napravljeno 13.12.2026.: `prefetch={false}` na svih 29 poveznica u
+`app/` i `components/`, osim šest u `Navigacija.tsx` i `Podnozje.tsx`,
+gdje je riječ o stalnim poveznicama koje se ponavljaju na svakoj
+stranici. Jedina posljedica je da se klik otvori djelić sekunde
+sporije. Napomena zašto je tako stoji u `PoveznicaIgraca.tsx` i
+`PoveznicaKluba.tsx`, da se ne vrati natrag.
+
+Tri stvari koje piše Vercelova stranica, a treba ih znati:
+
+- Na veći paket se prelazi POČETKOM SLJEDEĆEG CIKLUSA, ne odmah, i
+  povremeni skokovi ga ne okidaju. Paket se mijenja i ručno, gumbom
+  Configure pod Billing, a i ta promjena vrijedi od sljedećeg ciklusa.
+  Dakle ako potrošnja padne ispod milijuna, paket se vraća na
+  uključeni, ali se to mora napraviti ručno.
+- Flat Rate CDN se može i ugasiti (Billing, prekidač, pa potvrda).
+  Tada se od sljedećeg ciklusa plaća po potrošnji. Cijene po jedinici
+  stoje na stranici "CDN pricing and usage" i NISU provjerene.
+- Flat Rate CDN nije namijenjen masovnoj isporuci datoteka ni CDN-u
+  kao spremištu. Nas se to ne tiče, stranica je obična.
+
+Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
+tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
+rekao da nisu slike, a kod je rekao tko ih onda traži.
+
 **U CSS-u svi `@import` moraju biti prije `@import "tailwindcss"`.**
 Tailwind se razmota u stotine redaka i svaki `@import` iza njega ruši build.
 
