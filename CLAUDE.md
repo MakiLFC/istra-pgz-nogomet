@@ -1989,6 +1989,16 @@ Tri stvari koje piše Vercelova stranica, a treba ih znati:
 - Flat Rate CDN nije namijenjen masovnoj isporuci datoteka ni CDN-u
   kao spremištu. Nas se to ne tiče, stranica je obična.
 
+UKLJUČENI PAKET SE NE DA VRATITI DOK JE POTROŠNJA VISOKA. Isti dan je
+pokušano u Configure odabrati uključeni paket od milijun, a kružić je
+bio zaključan, uz objašnjenje "Recent CDN usage exceeds this capacity".
+Dakle zakazani prelazak na 20 dolara se ne otkazuje unaprijed; mogućnost
+se otvori tek kad potrošnja padne. Plan je zato: izmjena je objavljena
+13.12., jedan ciklus (19.12. do 19.01.) plaća se 20 dolara više, a čim
+se uključeni paket da odabrati, odabere se, i vrijedi od sljedećeg
+ciklusa. PAYGO se ne dira, jer je paket fiksna cijena bez računa po
+komadu, pa ostanak na njemu ne može iznenaditi.
+
 Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
 tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
 rekao da nisu slike, a kod je rekao tko ih onda traži.
