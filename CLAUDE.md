@@ -2450,6 +2450,15 @@ Nasljednici, odredišta i iznosi se NIKAD ne pogađaju; piše se samo ono
   otvorena. Novi klub nije naveden. Kod nas stoji u zapisniku 11. kola
   (Ližnjan - Umag), s brojem 30, kao vratar.
 
+**ZIMSKA SERIJA KLUBOVA, OD 14.12.2026. DO 05.02.2027.** Andrejev plan od
+13.12.2026.: do proljeća svaki dan jedan članak, klub i njegov pregled
+polusezone, svih 49 klubova (16 iz 3. NL, 13 iz 4. NL, 14 iz 1. ŽNL i 6
+iz 2. ŽNL), uz pauzu 24. do 26.12. te 31.12. i 1.1. Raspored po danima
+stoji u `planovi/zimska-serija-klubova.txt`: lige redom 3. NL, 4. NL,
+1. ŽNL, 2. ŽNL, a unutar lige od dna prema vrhu jesenske ljestvice.
+Prva utakmica proljeća je 20.02.2027. (Nehaj - Pazinka-Pazin i
+Kraljevica - Jadran-Poreč), pa veljača ostaje za prijelazni rok i najave.
+
 **Nakon objavljenog pregleda ide provjera promjena u ljestvicama.** Posao
 "Preračunaj ljestvice", radnja `promjene`, s upisanim brojem kola. Ispiše
 komu je u tom kolu narastao broj golova ili kartona i provjeri zbroj
