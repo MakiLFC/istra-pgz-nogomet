@@ -1999,6 +1999,29 @@ se uključeni paket da odabrati, odabere se, i vrijedi od sljedećeg
 ciklusa. PAYGO se ne dira, jer je paket fiksna cijena bez računa po
 komadu, pa ostanak na njemu ne može iznenaditi.
 
+Vercelova podrška je 13.12.2026. na upit odgovorila ovako, i to je
+najtočnije što o tome imamo:
+
+- Zakazani prelazak se ne može spriječiti ni ručno otključati, ali
+  račun koji to pokazuje nije konačan.
+- Uključeni paket se otključa SAM, čim potrošnja u ZADNJIH 30 DANA
+  UNATRAG padne ispod milijun zahtjeva I ispod 1 TB prijenosa. Tada se
+  odabere u Billing, Flat Rate CDN, Configure, i vrijedi od sljedećeg
+  ciklusa. Samo se ne spušta.
+- Gašenje paketa prije sljedećeg ciklusa prebacuje na plaćanje po
+  potrošnji, s manje predvidivim troškom.
+
+Prozor od 30 dana unatrag znači da se čeka da skupi dani ispadnu iz
+njega. Uz 40 tisuća zahtjeva dnevno prije izmjene i petnaestak tisuća
+poslije, prag se prelazi otprilike osam do deset dana nakon objave,
+dakle oko 22. do 24.12.2026. Tada se paket smije odabrati, a vrijedi od
+19.01.2027.
+
+Pouka je ista kao kod Vercelovih i Supabaseovih brojki ranije: prvo se
+pita na koje se RAZDOBLJE brojka odnosi. Ovdje nije bio ni dan ni
+obračunski ciklus nego prozor od trideset dana unatrag, i o tome ovisi
+kad se što smije napraviti.
+
 Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
 tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
 rekao da nisu slike, a kod je rekao tko ih onda traži.
