@@ -18,11 +18,11 @@ export default function Podnozje() {
     >
       Lokal-Arena, lokalni nogomet Istre i Primorsko-goranske županije ·{" "}
       podaci s HNS Semafora ·{" "}
-      <Link href="/impresum" className="hover:underline">
+      <Link prefetch={false} href="/impresum" className="hover:underline">
         Impresum
       </Link>{" "}
       ·{" "}
-      <Link href="/kontakt" className="hover:underline">
+      <Link prefetch={false} href="/kontakt" className="hover:underline">
         Kontakt
       </Link>
     </footer>

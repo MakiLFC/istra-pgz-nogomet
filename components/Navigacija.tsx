@@ -14,7 +14,7 @@ export default function Navigacija() {
       {/* Znak u samom gornjem lijevom kutu stranice - IZVAN sredinske trake
           u kojoj su naslov i lige. Prikazuje se tek kad ima mjesta u lijevoj
           margini (xl i šire); na užim ekranima ide uz naslov (vidi dolje). */}
-      <Link
+      <Link prefetch={false}
         href="/"
         aria-label="Lokal-Arena, naslovnica"
         className="absolute left-3 top-3 hidden xl:block"
@@ -25,7 +25,7 @@ export default function Navigacija() {
 
       <div className="mx-auto max-w-6xl px-6 py-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <Link href="/" className="flex items-center gap-3">
+          <Link prefetch={false} href="/" className="flex items-center gap-3">
             {/* isti znak, ali samo na užim ekranima gdje margine nema */}
             <span className="xl:hidden">
               <Grb size={42} />
@@ -59,7 +59,7 @@ export default function Navigacija() {
 
         <nav className="mt-4 flex flex-wrap gap-x-1 border-t border-white/15 pt-3">
           {LIGE.map((liga) => (
-            <Link
+            <Link prefetch={false}
               key={liga.slug}
               href={`/liga/${liga.slug}`}
               className="font-sans px-3 py-1.5 text-sm font-medium uppercase tracking-wide text-[var(--chalk)] opacity-75 transition-opacity hover:bg-white/10 hover:opacity-100"
@@ -67,7 +67,7 @@ export default function Navigacija() {
               {liga.naziv}
             </Link>
           ))}
-          <Link
+          <Link prefetch={false}
             href="/novosti"
             className="font-sans px-3 py-1.5 text-sm font-medium uppercase tracking-wide text-[var(--chalk)] opacity-75 transition-opacity hover:bg-white/10 hover:opacity-100"
           >
