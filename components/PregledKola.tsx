@@ -106,7 +106,7 @@ function BlokDerbiji({ utakmice }: { utakmice: UtakmicaMin[] }) {
   return (
     <Blok naslov="Derbiji vikenda">
       {redovi.map(({ liga, d }) => (
-        <Link
+        <Link prefetch={false}
           key={d.id}
           href={adresaLige(liga.slug, { kolo: d!.kolo })}
           className="block px-3 py-2.5 transition-opacity hover:opacity-75"

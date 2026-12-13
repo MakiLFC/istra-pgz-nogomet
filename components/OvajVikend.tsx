@@ -194,7 +194,7 @@ export default async function OvajVikend() {
       <ul className="space-y-1.5">
         {redovi.slice(0, 4).map((r) => (
           <li key={r.liga.slug} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-            <Link
+            <Link prefetch={false}
               href={adresaLige(r.liga.slug, { kolo: r.kolo })}
               className="font-sans text-sm font-medium hover:underline"
               style={{ color: "var(--pitch)" }}
@@ -221,7 +221,7 @@ export default async function OvajVikend() {
             </span>
 
             {r.poveznica && (
-              <Link
+              <Link prefetch={false}
                 href={`/novosti/${r.poveznica.slug}`}
                 className="font-sans text-xs font-medium hover:underline"
                 style={{ color: "var(--oxide)" }}

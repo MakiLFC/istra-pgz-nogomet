@@ -190,7 +190,7 @@ export default function Trazilica() {
                   role="option"
                   aria-selected={idx === oznacen}
                 >
-                  <Link
+                  <Link prefetch={false}
                     href={adresa(s)}
                     onMouseEnter={() => setOznacen(idx)}
                     className="flex items-baseline justify-between gap-3 border-b px-4 py-2.5 last:border-b-0"

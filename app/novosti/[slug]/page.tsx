@@ -96,7 +96,7 @@ export default async function StranicaClanka({
       <Navigacija />
 
       <main className="mx-auto max-w-2xl px-6 py-14">
-        <Link
+        <Link prefetch={false}
           href="/novosti"
           className="font-sans text-xs font-medium hover:underline"
           style={{ color: "var(--pitch)" }}
@@ -110,7 +110,7 @@ export default async function StranicaClanka({
           {clanak.natjecanje && (
             <p className="font-mono text-[10px] uppercase tracking-widest" style={{ color: "var(--ink-muted)" }}>
               {ligaSlug ? (
-                <Link href={`/liga/${ligaSlug}`} className="hover:underline" style={{ color: "var(--oxide)" }}>
+                <Link prefetch={false} href={`/liga/${ligaSlug}`} className="hover:underline" style={{ color: "var(--oxide)" }}>
                   {clanak.natjecanje}
                 </Link>
               ) : (

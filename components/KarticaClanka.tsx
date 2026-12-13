@@ -34,7 +34,7 @@ export default function KarticaClanka({
   className?: string;
 }) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/novosti/${clanak.slug}`}
       className={`block bg-white p-4 transition-opacity hover:opacity-80 ${className}`}
       style={{ border: "1px solid var(--line)" }}

@@ -102,7 +102,7 @@ function Redak({ u, klub }: { u: UtakmicaKluba; klub: string }) {
     >
       <IkonaTeren />
 
-      <Link
+      <Link prefetch={false}
         href={`/utakmica/${slugUtakmice(u)}`}
         className="w-16 shrink-0 font-mono text-[11px] hover:underline"
         style={{ color: "var(--ink-muted)" }}
@@ -231,7 +231,7 @@ export default async function StranicaKluba({
             {klub.lige.map((naziv) => {
               const liga = LIGE.find((l) => l.naziv === naziv);
               return liga ? (
-                <Link
+                <Link prefetch={false}
                   key={naziv}
                   href={`/liga/${liga.slug}`}
                   className="font-medium hover:underline"
@@ -258,7 +258,7 @@ export default async function StranicaKluba({
           <Otkrivanje kasnjenje={60}>
             <div className="mt-5 flex flex-wrap gap-1.5">
               {klub.sezone.map((s) => (
-                <Link
+                <Link prefetch={false}
                   key={s}
                   href={adresaKluba(klub.slug, s === klub.sezone[0] ? null : s)}
                   className="font-mono px-3 py-1.5 text-xs"
