@@ -35,16 +35,19 @@ def dohvati_utakmice(klub: str, sezona: str) -> list[dict]:
         print("Nedostaje SUPABASE_URL ili SUPABASE_SERVICE_KEY.")
         sys.exit(1)
 
+    parametri = {
+        "select": "natjecanje,sezona,kolo,domacin,gost,rezultat,"
+                  "postava_domacin,postava_gost",
+        "sezona": f"eq.{sezona}",
+        "order": "kolo.asc",
+    }
+    if klub:
+        parametri["or"] = f"(domacin.ilike.*{klub}*,gost.ilike.*{klub}*)"
+
     odgovor = requests.get(
         f"{adresa}/rest/v1/utakmice",
         headers={"apikey": kljuc, "Authorization": f"Bearer {kljuc}"},
-        params={
-            "select": "natjecanje,sezona,kolo,domacin,gost,rezultat,"
-                      "postava_domacin,postava_gost",
-            "sezona": f"eq.{sezona}",
-            "or": f"(domacin.ilike.*{klub}*,gost.ilike.*{klub}*)",
-            "order": "kolo.asc",
-        },
+        params=parametri,
         timeout=60,
     )
     if odgovor.status_code != 200:
@@ -132,6 +135,35 @@ def main() -> None:
         for ime in sorted(set(stara) & set(nova),
                           key=lambda i: -nova[i]["nastupi"]):
             print(redak(ime, nova[ime]))
+
+        print(f"\n=== TRAG: GDJE SU U {sezone[-1]} OVI KOJIH VISE NEMA")
+        gdje_su(set(stara) - set(nova), sezone[-1], klub)
+        print(f"\n=== TRAG: GDJE SU NOVI BILI U {sezone[-2]}")
+        gdje_su(set(nova) - set(stara), sezone[-2], klub)
+
+
+def gdje_su(imena: set, sezona: str, klub: str) -> None:
+    """Za svako ime ispiše u postavi kojeg DRUGOG kluba stoji te sezone.
+
+    Isto ime nije dokaz da je isti igrač. Ovo je trag za Andreja, a u
+    tekst ide tek kad on potvrdi.
+    """
+    nadjeno = defaultdict(lambda: defaultdict(int))
+    for u in dohvati_utakmice("", sezona):
+        for strana in ("domacin", "gost"):
+            ime_kluba = u.get(strana) or ""
+            if klub.lower() in ime_kluba.lower():
+                continue
+            for i in u.get(f"postava_{strana}") or []:
+                ime = (i.get("igrac") or i.get("ime") or "").strip()
+                if ime in imena:
+                    nadjeno[ime][f"{ime_kluba} ({u.get('natjecanje')})"] += 1
+    for ime in sorted(imena):
+        if nadjeno[ime]:
+            gdje = ", ".join(f"{k} {n}x" for k, n in nadjeno[ime].items())
+            print(f"  {ime:<36} {gdje}")
+        else:
+            print(f"  {ime:<36} nema ga ni u jednoj nasoj postavi")
 
 
 if __name__ == "__main__":
