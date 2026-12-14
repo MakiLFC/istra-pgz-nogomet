@@ -73,7 +73,7 @@ def zbroj_sezone(utakmice: list[dict], klub: str) -> tuple[dict, set]:
                 continue
             imena_kluba.add(f"{ime_kluba} ({u.get('natjecanje')})")
             for i in u.get(f"postava_{strana}") or []:
-                z = igraci[(i.get("ime") or "").strip()]
+                z = igraci[(i.get("igrac") or i.get("ime") or "").strip()]
                 z["pozivi"] += 1
                 if igrao(i):
                     z["nastupi"] += 1
