@@ -760,6 +760,13 @@ Otud dvije stvari:
 - MINUTA 0 JE NAJGORI IZBOR. Gotovo svi na svijetu zakazuju na okrugli
   sat, pa je red čekanja ondje najdulji. Naši podsjetnici od 14.12.2026.
   idu na neokruglu minutu (npr. `37 8 14 12 *`).
+- POSAO KOJI OTVARA ISSUE, A NE PREUZIMA KOD, MORA `gh`-u ZADATI
+  REPOZITORIJ: `gh issue create --repo "$GITHUB_REPOSITORY"`. Bez toga
+  padne s "fatal: not a git repository", jer `gh` inače repozitorij
+  čita iz preuzetog koda. Posao "Provjera termina" to nije trebao, jer
+  prije ispisa preuzima kod. Oba podsjetnika su 14.12.2026. pala upravo
+  na tome, i to je bilo ponavljanje pouke s fotografijama: alat nije bio
+  pokrenut od početka do kraja prije nego je predan.
 - ZAKAZANO POKRETANJE NIJE OBEĆANJE. Kad nešto mora stići, ne oslanja se
   samo na cron: ili se postavi više termina, ili se posao pokrene ručno
   (Actions, pa Run workflow), ili se provjeri je li krenuo. Prazan popis
