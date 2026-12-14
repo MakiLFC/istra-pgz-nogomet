@@ -749,6 +749,22 @@ Iz toga slijede dva pravila:
   pokretanja (`event: schedule`) za taj workflow. 05.09.2026. je zaključeno
   da subotnji cron "uopće nije krenuo", a krenuo je 114 minuta kasnije.
 
+DOPUNJENO 14.12.2026.: ZAKAZANO POKRETANJE ZNA I POTPUNO IZOSTATI, ne
+samo zakasniti. Podsjetnik zakazan za 09:00 UTC nije krenuo ni nakon
+gotovo šest sati, a posao je bio "active" i datoteka na mainu. GitHub
+zakazano pokretanje pod opterećenjem smije preskočiti, i o tome ne javi
+ništa.
+
+Otud dvije stvari:
+
+- MINUTA 0 JE NAJGORI IZBOR. Gotovo svi na svijetu zakazuju na okrugli
+  sat, pa je red čekanja ondje najdulji. Naši podsjetnici od 14.12.2026.
+  idu na neokruglu minutu (npr. `37 8 14 12 *`).
+- ZAKAZANO POKRETANJE NIJE OBEĆANJE. Kad nešto mora stići, ne oslanja se
+  samo na cron: ili se postavi više termina, ili se posao pokrene ručno
+  (Actions, pa Run workflow), ili se provjeri je li krenuo. Prazan popis
+  pokretanja znači ili da još nije, ili da neće uopće.
+
 Riješeno 07.09.2026. tako da se ne pomiče postojeći prolaz, nego se
 DODAJE rani. Mjerenjem se pokazalo da su zapisnici na HNS-u gotovi
 otprilike sat do sat i pol nakon zadnjeg zvižduka: 05.09. su utakmice

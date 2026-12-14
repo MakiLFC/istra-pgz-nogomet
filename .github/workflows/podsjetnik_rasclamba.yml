@@ -17,7 +17,7 @@ name: "Podsjetnik: raščlamba CDN zahtjeva"
 
 on:
   schedule:
-    - cron: "0 9 14 12 *"
+    - cron: "37 8 14 12 *"
   workflow_dispatch:
 
 permissions:
