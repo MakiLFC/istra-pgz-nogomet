@@ -1,0 +1,55 @@
+# Igrači kluba, samo ručno.
+#
+# ČEMU SLUŽI
+# Ispiše igrače jednog kluba po sezonama, iz postava u NAŠOJ bazi, i
+# usporedbom dviju sezona pokaže tko je nov, a koga više nema. Služi za
+# zimsku seriju klubova (dolasci i odlasci). Semafor ne dira.
+#
+# Baza zna samo tko je bio u postavi, ne kamo je tko otišao ni odakle je
+# došao. To se u tekstu ne pogađa.
+#
+# NE DIRA BAZU, samo čita (alati/igraci_kluba.py).
+
+name: Igrači kluba
+
+on:
+  workflow_dispatch:
+    inputs:
+      klub:
+        description: "Dio imena kluba, kako stoji u bazi (npr. Vinodol)"
+        required: true
+        type: string
+      sezone:
+        description: "Sezone odvojene zarezom"
+        required: false
+        default: "2025/26,2026/27"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  igraci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Preuzmi kod
+        uses: actions/checkout@v7
+
+      - name: Postavi Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Instaliraj pakete
+        run: pip install requests
+
+      - name: Ispiši igrače
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          KLUB: ${{ inputs.klub }}
+          SEZONE: ${{ inputs.sezone }}
+          PYTHONUNBUFFERED: "1"
+        run: python alati/igraci_kluba.py
