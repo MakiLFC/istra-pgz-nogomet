@@ -125,6 +125,14 @@ promijeni, mora stići pisanim putem od HNS-a.
     `pregled_kola()`. Zamjenjuje "Ispis kola". BROJ KOLA SE UVIJEK
     UPISUJE: bez njega funkcija uzme prvo kolo koje nije do kraja
     odigrano, a to kod 3. NL daje 5. kolo, zbog odgođene utakmice.
+  - `.github/workflows/igraci_kluba.yml` ("Igrači kluba") samo ručno,
+    od 14.12.2026.: iz postava u NAŠOJ bazi ispiše igrače jednog kluba
+    po sezonama (nastupi, golovi, kartoni), tko je nov, a koga više
+    nema, te u postavi kojeg drugog našeg kluba stoji isto ime. Služi
+    za zimsku seriju klubova. ISTO IME NIJE DOKAZ DA JE ISTI IGRAČ, pa
+    klub odakle je tko došao ili kamo je otišao ide u tekst tek kad ga
+    Andrej potvrdi. Uz to, zbroj golova iz postava ne broji autogole
+    protivnika, pa nije ukupan broj golova momčadi.
   - `.github/workflows/ispis_kola.yml` ("Ispis kola") samo ručno: suhi
     prolaz koji ispiše sve za pisanje najave ili pregleda jednog kola.
     Od 31.10.2026. ima kvačicu "bez postava": postave su najdulji dio
