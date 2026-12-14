@@ -2045,6 +2045,37 @@ pita na koje se RAZDOBLJE brojka odnosi. Ovdje nije bio ni dan ni
 obračunski ciklus nego prozor od trideset dana unatrag, i o tome ovisi
 kad se što smije napraviti.
 
+POTVRĐENO 14.12.2026., dan nakon izmjene, isti raspon od 12 sati i isto
+grupiranje po rutama:
+
+```
+                      13.12.     14.12.
+/igrac/[slug]         5,2 tis.   1,2 tis.
+/liga/[slug]          4,3 tis.   ispod 60
+/utakmica/[slug]      2,6 tis.   620
+/klub/[slug]          2,5 tis.   52
+/                     963        196
+/impresum, /kontakt   527 i 534  ispali iz prvih deset
+/novosti/[slug]       422        70
+zbroj prvih deset    18,3 tis.   3,2 tis.
+prijenos (12 sati)    180 MB     85 MB
+```
+
+Dakle oko osam do deset tisuća zahtjeva dnevno umjesto četrdeset, što je
+mjesečno oko 270 tisuća od dopuštenog milijuna.
+
+DVIJE STVARI KOJE TREBA ZNATI UZ TU USPOREDBU:
+
+- `/novosti/[slug]` je TAKOĐER pao, s 422 na 70, iako je predviđeno da
+  ostane isti jer su to pravi čitatelji. Predviđanje je bilo krivo: i
+  kartice članaka na naslovnici i u novostima skidale su se unaprijed,
+  pa je i ondje većina bila prefetch. Pravih otvaranja članka ima
+  sedamdesetak u pola dana.
+- 13.12. je bila nedjelja, a 14.12. ponedjeljak, pa je dio pada i običan
+  tjedni ritam. To ne objašnjava da su impresum i kontakt nestali s
+  popisa ni da je klub pao s 2,5 tisuće na 52; to može samo prestanak
+  unaprijednog skidanja.
+
 Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
 tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
 rekao da nisu slike, a kod je rekao tko ih onda traži.
