@@ -24,9 +24,9 @@ name: "Podsjetnik: CDN paket"
 
 on:
   schedule:
-    - cron: "0 8 21 12 *"
-    - cron: "0 8 5 1 *"
-    - cron: "0 8 15 1 *"
+    - cron: "23 7 21 12 *"
+    - cron: "41 7 5 1 *"
+    - cron: "17 7 15 1 *"
   workflow_dispatch:
 
 permissions:
@@ -80,5 +80,6 @@ jobs:
           i ovaj issue zatvori.
           TXT
           gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
             --title "Vercel: vratiti uključeni CDN paket ($(date +%d.%m.%Y.))" \
             --body-file podsjetnik.txt
