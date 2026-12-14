@@ -2,6 +2,9 @@ slug: polusezona-vinodol-3-nl-zapad-2627
 naslov: JESEN VINODOLA: ŠEST PORAZA GOLOM RAZLIKE I ČETIRI ISPUŠTENA VODSTVA
 sazetak: Vinodol je jesen 3. NL Zapad završio na posljednjem mjestu, s 12 bodova iz tri pobjede, tri remija i devet poraza. Čak šest poraza bilo je golom razlike, a u četiri utakmice vodio je i nije pobijedio. Edmar Junior Dos Santos Neves s pet golova najbolji mu je strijelac, a za pretposljednjim Halubjanom zaostaje dva boda.
 natjecanje: 3. NL Zapad
+slika_url: /slike/clanci/polusezona-vinodol-2627.jpg
+slika_opis: Nogometaši Vinodola slave u svlačionici
+slika_kadar: 58
 ---
 Vinodol je jesenski dio 3. NL Zapad završio na posljednjem, 16. mjestu. U 15 utakmica upisao je tri pobjede, tri remija i devet poraza, uz gol razliku 16:26, i skupio 12 bodova. Halubjan na 15. mjestu ima dva boda više, Rudar na 14. tri, a skupina od četiri kluba, Buje, Rovinj, Naprijed i Jadran-Poreč, ima po 17 bodova, pet više od Vinodola.
 
@@ -29,6 +32,8 @@ STRIJELCI
 
 Najbolji strijelac Vinodola je Edmar Junior Dos Santos Neves s pet golova. Zabijao je protiv Pazinke, Jadran-Poreča, Rudara (dva) i Buja, pa su obje gostujuće pobjede stigle upravo njegovim golovima. Badara Seck ima četiri pogotka, od toga dva protiv Banjola. Po dva gola zabili su Marcelo Suden i Deni Rubčić, a po jedan Din Pozderac, Ennio Travaglia i Antonio Mazzarolli. Sedam različitih strijelaca zabilo je ukupno 16 golova.
 
+Vratar Matija Ugrinović branio je na svih 15 utakmica i odigrao svih 1350 minuta, a na svih 15 nastupio je i Din Pozderac.
+
 Vinodol je dvaput ostao s igračem manje. Duje Zrilić isključen je u 58. minuti u Hreljinu protiv Naprijeda, a Domagoj Barac nakon drugog žutog kartona u Viškovu protiv Halubjana.
 
-U proljeće Vinodol kreće s dna ljestvice, dva boda iza Halubjana i tri iza Rudara.
+U proljeće Vinodol kreće s dna ljestvice, dva boda iza Halubjana i tri iza Rudara. Prvi je na redu Rovinj, kod kuće u 16. kolu, u subotu 27. veljače 2027. u 15 sati, dakle upravo protivnik od kojeg je sezona počela porazom.
