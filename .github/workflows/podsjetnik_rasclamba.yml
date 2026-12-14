@@ -68,5 +68,6 @@ jobs:
           .github/workflows/podsjetnik_rasclamba.yml i zatvori ovaj issue.
           TXT
           gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
             --title "Poslati raščlambu CDN zahtjeva ($(date +%d.%m.%Y.))" \
             --body-file podsjetnik.txt

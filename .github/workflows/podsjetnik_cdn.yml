@@ -80,5 +80,6 @@ jobs:
           i ovaj issue zatvori.
           TXT
           gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
             --title "Vercel: vratiti uključeni CDN paket ($(date +%d.%m.%Y.))" \
             --body-file podsjetnik.txt
