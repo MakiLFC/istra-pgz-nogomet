@@ -42,7 +42,10 @@ def dohvati_utakmice(klub: str, sezona: str) -> list[dict]:
         "order": "kolo.asc",
     }
     if klub:
-        parametri["or"] = f"(domacin.ilike.*{klub}*,gost.ilike.*{klub}*)"
+        # Vrijednost ide pod navodnike: zagrada u imenu ("NK Rudar (L)")
+        # inace razbije PostgREST-ov izraz i upit tiho vrati nula utakmica.
+        uzorak = f'"*{klub}*"'
+        parametri["or"] = f"(domacin.ilike.{uzorak},gost.ilike.{uzorak})"
 
     odgovor = requests.get(
         f"{adresa}/rest/v1/utakmice",
