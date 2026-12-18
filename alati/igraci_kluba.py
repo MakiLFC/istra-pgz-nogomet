@@ -124,6 +124,14 @@ def main() -> None:
                              key=lambda p: (-p[1]["nastupi"], p[0])):
             print(redak(ime, z))
 
+    # Kola u kojima je tko igrao, za zadnju sezonu. Kad se broj nastupa ne
+    # slaze sa Semaforom, odavde se vidi koje kolo nekome fali.
+    zadnja = po_sezoni.get(sezone[-1]) or {}
+    print(f"\n=== KOLA PO IGRACU ({sezone[-1]})")
+    for ime, z in sorted(zadnja.items(), key=lambda p: p[0]):
+        if z["kola"]:
+            print(f"  {ime:<36} {' '.join(str(k) for k in sorted(z['kola']))}")
+
     if len(sezone) >= 2:
         stara, nova = po_sezoni[sezone[-2]], po_sezoni[sezone[-1]]
         print(f"\n=== NOVI U {sezone[-1]} (nema ih u postavama {sezone[-2]})")
