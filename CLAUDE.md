@@ -133,6 +133,13 @@ promijeni, mora stići pisanim putem od HNS-a.
     klub odakle je tko došao ili kamo je otišao ide u tekst tek kad ga
     Andrej potvrdi. Uz to, zbroj golova iz postava ne broji autogole
     protivnika, pa nije ukupan broj golova momčadi.
+    SEMAFOR BROJI I ODGOĐENU UTAKMICU. Provjereno 18.12.2026. na
+    Jadran-Poreču: jedanaestorici igrača Semafor je pokazivao nastup i
+    90 minuta više nego naša baza, a razlika je bila početna postava
+    utakmice Kraljevica - Jadran-Poreč (15. kolo), odgođene zbog bure
+    nakon što je postava već upisana. Ondje vrijedi NAŠ broj. Isto
+    vrijedi za Kraljevicu, Nehaj i Pazinku. Ispis "KOLA PO IGRACU" u
+    istom poslu pokazuje koje kolo kome fali.
   - `.github/workflows/ispis_kola.yml` ("Ispis kola") samo ručno: suhi
     prolaz koji ispiše sve za pisanje najave ili pregleda jednog kola.
     Od 31.10.2026. ima kvačicu "bez postava": postave su najdulji dio
