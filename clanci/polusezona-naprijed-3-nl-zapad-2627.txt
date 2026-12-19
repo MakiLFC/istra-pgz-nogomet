@@ -1,7 +1,10 @@
 slug: polusezona-naprijed-3-nl-zapad-2627
 naslov: JESEN NAPRIJEDA: TRI PORAZA BEZ POGOTKA I PROMJENA NA KLUPI, A POD DERANJOM 14 BODOVA IZ 11 KOLA
-sazetak: Naprijed je jesenski dio 3. NL Zapad završio na 12. mjestu, sa 17 bodova iz pet pobjeda, dva remija i osam poraza. Nakon tri poraza bez postignutog gola klupu je napustio Đoni Tafra, a od petog kola momčad vodi Darko Deranja, pod kojim je u 11 utakmica skupila 14 bodova. Leon Petrović sa šest i Robert Jandrek s pet golova najbolji su strijelci.
+sazetak: Naprijed je jesenski dio 3. NL Zapad završio na 12. mjestu, sa 17 bodova iz pet pobjeda, dva remija i osam poraza. Nakon tri poraza bez postignutog gola klub se zahvalio treneru Đoniju Tafri, a od petog kola momčad vodi Darko Deranja, pod kojim je u 11 utakmica skupila 14 bodova. Leon Petrović sa šest i Robert Jandrek s pet golova najbolji su strijelci.
 natjecanje: 3. NL Zapad
+slika_url: storage:clanci/pregled1kolohreljin.jpg
+slika_opis: Susret Naprijed (H) - Kraljevica na Lonji u Hreljinu, prvo kolo sezone
+slika_potpis: Foto: Lokal-Arena
 ---
 Naprijed je jesenski dio 3. NL Zapad završio na 12. mjestu. U 15 utakmica upisao je pet pobjeda, dva remija i osam poraza, uz gol razliku 22:30, i skupio 17 bodova. Jednako bodova imaju Buje i Rovinj iznad njega te Jadran-Poreč ispod, koji ima i utakmicu manje, a Rudar na 14. mjestu ima dva boda manje.
 
@@ -9,9 +12,9 @@ Prošle sezone Naprijed je završio na desetom mjestu s 39 bodova, a nakon prvih
 
 TRI PORAZA BEZ POGOTKA I PROMJENA NA KLUPI
 
-Sezona je počela teško. Na Lonji je Kraljevica slavila 2:0, u Senju je Nehaj zabio četiri gola, a kod kuće je Pomorac pobijedio 5:0. Nakon tri kola Naprijed je bio posljednji, bez boda i bez postignutog gola, uz gol razliku 0:11. Klupu je tada napustio Đoni Tafra.
+Sezona je počela teško. Na Lonji je Kraljevica slavila 2:0, u Senju je Nehaj zabio četiri gola, a kod kuće je Pomorac pobijedio 5:0. Nakon tri kola Naprijed je bio posljednji, bez boda i bez postignutog gola, uz gol razliku 0:11. Bio je to jedini klub lige bez boda i bez pogotka.
 
-U 4. kolu Naprijed je vodio Andro Švrljuga, i baš je tada stigla prva pobjeda. U Rovinju je slavio 3:1, golovima Roberta Jandreka u 7. i 43. te Dine Dukađina u 17. minuti. Bili su to i prvi golovi Naprijeda u sezoni.
+Uoči 4. kola Naprijed je promijenio trenera: dotadašnjem treneru Đoniju Tafri zahvalili su na suradnji, a momčad je privremeno preuzeo Andro Švrljuga. Promjena je odmah urodila plodom. Na Valbruni u Rovinju Naprijed je slavio 3:1, golovima Roberta Jandreka u 7. i 43. te Dine Dukađina u 17. minuti. Bili su to i prvi golovi Naprijeda u sezoni.
 
 Od 5. kola momčad vodi Darko Deranja, dotadašnji trener Vinodola, dok je na Bahalinu njegovo mjesto preuzeo Marko Čop. Deranja je debitirao porazom od Pazinke 1:2 na Lonji, a nakon pet kola Naprijed je i dalje bio posljednji, s tri boda.
 

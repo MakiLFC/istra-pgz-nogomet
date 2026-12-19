@@ -24,6 +24,11 @@ pa tekst članka točno onako kako ide na stranicu:
     ---
     Peto kolo 1. ŽNL PGŽ igra se ...
 
+Fotografija koja je već u spremištu baze (Storage) zadaje se kao
+"slika_url: storage:clanci/ime.jpg"; alat pri upisu ispred stavi javnu
+adresu spremišta. Tako se ista slika koristi u drugom članku, a adresa
+baze ne mora stajati u repozitoriju (od 19.12.2026.).
+
 Obavezni su slug, naslov, sazetak i natjecanje (prazno ili "nema" znači
 da članak ne ide pod ligu). Slika, opis, potpis i kadar nisu obavezni.
 Slug mora biti jednak imenu datoteke, da se ne upiše tuđi članak.
@@ -390,6 +395,12 @@ def ispisi_stanje(redak_baze, redak_datoteke=None):
                                  else "RAZLIKUJE SE u: " + ", ".join(razlike)))
 
 
+def adresa_spremista(adresa: str, vrijednost: str) -> str:
+    """'storage:clanci/x.jpg' -> javna adresa te datoteke u spremištu."""
+    put = vrijednost[len("storage:"):].strip().lstrip("/")
+    return f"{adresa.rstrip('/')}/storage/v1/object/public/{put}"
+
+
 def trazi(baza, rijec: str) -> None:
     """Samo čita: članci s tom riječju, fotografija i odlomci s riječju."""
     redci = baza.trazi(rijec.strip())
@@ -454,6 +465,8 @@ def main():
     if not adresa or not kljuc:
         raise SystemExit("Nedostaju SUPABASE_URL i SUPABASE_SERVICE_KEY.")
     baza = Baza(adresa, kljuc)
+    if redak and str(redak.get("slika_url") or "").startswith("storage:"):
+        redak["slika_url"] = adresa_spremista(adresa, redak["slika_url"])
 
     if args.radnja in ("upis", "upis-i-objava"):
         upisi(baza, redak)
