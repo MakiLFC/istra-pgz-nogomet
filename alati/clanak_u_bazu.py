@@ -40,6 +40,11 @@ RADNJE
   provjeri       ispiše stanje u bazi i usporedi ga s datotekom
   obrisi         obriše članak iz baze, ali SAMO neobjavljen; objavljeni
                  se prvo mora skinuti, da se slučajno ne obriše živ članak
+  trazi          SAMO ČITA. Umjesto sluga zada se riječ ili slug; ispiše
+                 svaki članak koji je ima u slugu, naslovu ili tekstu, s
+                 fotografijom (adresa, opis, potpis, kadar) i odlomcima u
+                 kojima riječ stoji. Za članke kojih nema u mapi clanci,
+                 jer su upisani kroz SQL Editor (od 19.12.2026.)
 
 SAŽETAK UZ ZAPISNIK  clanci/sazetak-<nešto>.txt
 Kratak osvrt koji stoji ispod zapisnika na stranici utakmice ide u
@@ -224,6 +229,15 @@ class Baza:
         redci = self._provjeri(o, "Dohvat članka")
         return redci[0] if redci else None
 
+    def trazi(self, rijec):
+        uzorak = f'"*{rijec}*"'
+        o = requests.get(self.cilj, headers=self.zaglavlja, timeout=30, params={
+            "or": f"(slug.ilike.{uzorak},naslov.ilike.{uzorak},tekst.ilike.{uzorak})",
+            "select": "slug,naslov,objavljen,objavljeno_u,slika_url,slika_opis,"
+                      "slika_potpis,slika_kadar,tekst",
+            "order": "objavljeno_u.asc"})
+        return self._provjeri(o, "Traženje članaka")
+
     def dodaj(self, podaci):
         o = requests.post(self.cilj, headers=self.zaglavlja, json=podaci, timeout=30)
         return self._provjeri(o, "Upis novog članka")[0]
@@ -376,12 +390,37 @@ def ispisi_stanje(redak_baze, redak_datoteke=None):
                                  else "RAZLIKUJE SE u: " + ", ".join(razlike)))
 
 
+def trazi(baza, rijec: str) -> None:
+    """Samo čita: članci s tom riječju, fotografija i odlomci s riječju."""
+    redci = baza.trazi(rijec.strip())
+    print(f"Članaka s '{rijec}': {len(redci)}")
+    malo = rijec.strip().lower()
+    for r in redci:
+        print(f"\n=== {r.get('slug')}  ({'objavljen' if r.get('objavljen') else 'neobjavljen'},"
+              f" {r.get('objavljeno_u')})")
+        print(f"  naslov:  {r.get('naslov')}")
+        for k in ("slika_url", "slika_opis", "slika_potpis", "slika_kadar"):
+            print(f"  {k}: {r.get(k) or '(nema)'}")
+        for odlomak in (r.get("tekst") or "").split("\n"):
+            if malo in odlomak.lower():
+                print(f"  > {odlomak}")
+
+
 def main():
     p = argparse.ArgumentParser(description="Članak u bazu")
     p.add_argument("clanak", help="slug članka ili putanja datoteke u mapi clanci")
     p.add_argument("--radnja", default="upis",
-                   choices=["upis", "upis-i-objava", "objavi", "skini", "provjeri", "obrisi"])
+                   choices=["upis", "upis-i-objava", "objavi", "skini", "provjeri", "obrisi",
+                            "trazi"])
     args = p.parse_args()
+
+    if args.radnja == "trazi":
+        adresa = os.environ.get("SUPABASE_URL") or ""
+        kljuc = os.environ.get("SUPABASE_SERVICE_KEY") or ""
+        if not adresa or not kljuc:
+            raise SystemExit("Nedostaju SUPABASE_URL i SUPABASE_SERVICE_KEY.")
+        trazi(Baza(adresa, kljuc), args.clanak)
+        return
 
     putanja = putanja_clanka(args.clanak)
     slug = putanja.stem

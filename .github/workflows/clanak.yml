@@ -15,6 +15,8 @@
 #           skini          vrati u neobjavljene
 #           provjeri       stanje u bazi, usporedba s datotekom
 #           obrisi         samo neobjavljen članak
+#           trazi          samo čita: u polje clanak ide riječ, ispiše
+#                          članke s njom, fotografiju i odlomke
 #
 # Isti ključevi kao scraper i "Fotografija za članak" (SUPABASE_URL i
 # SUPABASE_SERVICE_KEY u Settings -> Secrets and variables -> Actions).
@@ -40,6 +42,7 @@ on:
           - skini
           - provjeri
           - obrisi
+          - trazi
 
 permissions:
   contents: read
