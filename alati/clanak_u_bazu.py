@@ -238,8 +238,8 @@ class Baza:
         uzorak = f'"*{rijec}*"'
         o = requests.get(self.cilj, headers=self.zaglavlja, timeout=30, params={
             "or": f"(slug.ilike.{uzorak},naslov.ilike.{uzorak},tekst.ilike.{uzorak})",
-            "select": "slug,naslov,objavljen,objavljeno_u,slika_url,slika_opis,"
-                      "slika_potpis,slika_kadar,tekst",
+            "select": "slug,naslov,sazetak,natjecanje,objavljen,objavljeno_u,slika_url,"
+                      "slika_opis,slika_potpis,slika_kadar,tekst",
             "order": "objavljeno_u.asc"})
         return self._provjeri(o, "Traženje članaka")
 
@@ -402,7 +402,10 @@ def adresa_spremista(adresa: str, vrijednost: str) -> str:
 
 
 def trazi(baza, rijec: str) -> None:
-    """Samo čita: članci s tom riječju, fotografija i odlomci s riječju."""
+    """Samo čita: članci s tom riječju, fotografija i odlomci s riječju.
+
+    Kad je riječ točno slug članka, ispiše cijeli članak u obliku datoteke.
+    """
     redci = baza.trazi(rijec.strip())
     print(f"Članaka s '{rijec}': {len(redci)}")
     malo = rijec.strip().lower()
@@ -412,6 +415,19 @@ def trazi(baza, rijec: str) -> None:
         print(f"  naslov:  {r.get('naslov')}")
         for k in ("slika_url", "slika_opis", "slika_potpis", "slika_kadar"):
             print(f"  {k}: {r.get(k) or '(nema)'}")
+        if r.get("slug") == rijec.strip():
+            # Točan slug: ispiše se cijeli članak u obliku datoteke iz mape
+            # clanci, da se stariji članak, upisan prije te mape, može
+            # spremiti kao datoteka i ispraviti običnim upisom.
+            print("----- POCETAK DATOTEKE -----")
+            for k in ("slug", "naslov", "sazetak", "natjecanje", "slika_url",
+                      "slika_opis", "slika_potpis", "slika_kadar"):
+                if r.get(k):
+                    print(f"{k}: {r.get(k)}")
+            print("---")
+            print(r.get("tekst") or "")
+            print("----- KRAJ DATOTEKE -----")
+            continue
         for odlomak in (r.get("tekst") or "").split("\n"):
             if malo in odlomak.lower():
                 print(f"  > {odlomak}")
