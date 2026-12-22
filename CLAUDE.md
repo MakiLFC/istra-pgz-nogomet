@@ -28,12 +28,14 @@ Time doplata od 20 dolara mjesečno prestaje, od sljedećeg obračunskog
 ciklusa. Ako kružić još nije aktivan, uz njega piše "Recent CDN usage
 exceeds this capacity", pa treba pričekati koji dan.
 
-STANJE 22.12.2026.: potrošnja u zadnjih 30 dana je 876 tisuća od
-milijun, dakle uvjet je ispunjen, a kružić je SVEJEDNO zaključan.
-Dakle Vercel ili ne gleda baš tu brojku ili je ne osvježava odmah. Ako
-ostane zaključan do kraja tjedna, piše se podršci i prilaže snimka
-ekrana Observability, CDN Requests, raspon "Last 30 days". Rok je
-18.01.2027., jer promjena vrijedi tek od sljedećeg ciklusa.
+STANJE 22.12.2026.: kružić je zaključan s pravom. Vercelov agent je
+na upit pogledao obračunske podatke i rekao da je u zadnjih 30 dana,
+do 22.12., bilo 1.340.280 CDN zahtjeva, dakle IZNAD milijuna.
+Observability za isti raspon pokazuje 876 tisuća, ali ta brojka nije
+ona po kojoj se kružić otključava. Po računici ispod brojka pada ispod
+milijuna oko 29.12., pa se od tada svaki dan proba Configure. Rok je
+18.01.2027., jer promjena vrijedi tek od sljedećeg ciklusa, pa ima
+tri tjedna zalihe.
 
 KAD ANDREJ KAŽE DA JE GOTOVO: obriši ovaj odjeljak iz `CLAUDE.md`,
 zatvori issue #199 na GitHubu i obriši
@@ -2161,6 +2163,23 @@ racun             40 USD, i to su samo dvije pretplate
 Dakle potrošnja je oko trećine uključenog paketa od milijun, a sve
 mjereno stane u kredit. Pouka je ista kao i dosad: kad brojka iznenadi,
 gleda se raščlamba, a ne graf koji zbraja više vrsta troška.
+
+**OBSERVABILITY I OBRAČUN NE BROJE ISTO, I ZA KRUŽIĆ VRIJEDI OBRAČUN.**
+22.12.2026. je Observability za zadnjih 30 dana pokazivao 876 tisuća
+CDN zahtjeva, dakle ispod milijuna, a kružić uz uključeni paket bio je
+i dalje zaključan. Iz toga je prvo zaključeno da Vercel kasni s
+osvježavanjem. Krivo. Vercelov agent (vercel.com/help, odabir
+"Vercel", pa pitanje u polje) pogledao je obračunske podatke i rekao
+da ih je 1.340.280, dakle iznad milijuna, te da zaključavanje gleda
+potrošnju CIJELOG TIMA kroz zadnjih 30 dana unatrag, a ne obračunski
+ciklus. Razliku od oko 460 tisuća ni on nije znao objasniti; prva
+sumnja je filtar "Production" na ekranu Observabilityja.
+
+Pouka: Observabilityjeva brojka je dobra za traženje uzroka, kao kod
+prefetcha, ali NIJE mjerilo po kojem Vercel odlučuje. Kad se čeka da
+se nešto otključa ili da potrošnja padne ispod praga, pita se agent
+za obračunsku brojku, jer je ona mjerodavna i nije vidljiva u
+sučelju.
 
 **UPOZORENJE JE POSTOJALO, ALI NIJE BILO DOSTAVLJENO.** Riješeno
 22.12.2026. Vercel je skok CDN zahtjeva primijetio sam, 12.12., i
