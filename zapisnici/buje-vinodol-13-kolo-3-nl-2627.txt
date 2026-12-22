@@ -9,6 +9,7 @@ gledatelja: 150
 suci: Daniel Starčević, Matej Bezelj, David Ružić. Delegat: Aljoša Radolović.
 ---
 # Prepisano iz snimke zaslona od 14.11.2026.
+# Ispravljeno 22.12.2026. po Semaforu: Švenda za Čakaruna u 84', izmjene Vinodola u 80'.
 
 [domacin]
 22 | Matteo Fabac | vratar
@@ -19,7 +20,7 @@ suci: Daniel Starčević, Matej Bezelj, David Ružić. Delegat: Aljoša Radolovi
 14 | Damir Bartulović | 54' zuti
 18 | Matija Kalizan
 23 | Stefan Stefanovski
-27 | Dario Čakarun
+27 | Dario Čakarun | 84' izlazak
 33 | Ivan Iveljić
 77 | Mark Bulešić | 65' izlazak
 
@@ -32,14 +33,14 @@ suci: Daniel Starčević, Matej Bezelj, David Ružić. Delegat: Aljoša Radolovi
 17 | Victor Kargbo | 84' ulazak
 26 | William Ayanda Maseko
 88 | Leon Lakošeljac
-99 | Borna Švenda
+99 | Borna Švenda | 84' ulazak
 
 [gost]
 99 | Matija Ugrinović | vratar
 4 | Tin Lagumdžija | 58' zuti
-8 | Antonio Mazzarolli | 81' izlazak
+8 | Antonio Mazzarolli | 80' izlazak
 9 | Edmar Junior Dos Santos Neves | 29' gol, 58' izlazak
-10 | Deni Rubčić | 81' izlazak
+10 | Deni Rubčić | 80' izlazak
 11 | Luka Filipović | (C), 72' izlazak
 14 | Badara Seck | 90+5' zuti
 18 | Marcelo Suden | 31' zuti
@@ -50,10 +51,10 @@ suci: Daniel Starčević, Matej Bezelj, David Ružić. Delegat: Aljoša Radolovi
 [gost pricuva]
 5 | Domagoj Barac | 46' ulazak, 66' zuti
 19 | Sven Ratković
-20 | Ivo Humberto Kreusch Junior | 81' ulazak, 83' zuti
+20 | Ivo Humberto Kreusch Junior | 80' ulazak, 83' zuti
 21 | Gabriel Proleta | 72' ulazak
 23 | Din Pozderac | 58' ulazak, 62' zuti
-24 | David Butorac | 81' ulazak
+24 | David Butorac | 80' ulazak
 25 | Maro Brčić
 50 | Duje Zrilić
 91 | Adriano Šmit
