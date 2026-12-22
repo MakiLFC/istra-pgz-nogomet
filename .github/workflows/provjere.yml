@@ -14,7 +14,13 @@
 #    zasjenila je funkciju istog imena, pa je poziv pukao s
 #    "'str' object is not callable". Testovi to nisu mogli uhvatiti,
 #    pyflakes je javljao "redefinition of unused 'opis_utakmice'".
-# 2. Testove koji ne diraju internet ni bazu.
+# 2. Da nijedna <Link> poveznica u app/ i components/ nije ostala bez
+#    prefetch={false}. Bez te oznake Next svaku poveznicu koja se pojavi
+#    na ekranu skine u pozadini, a kod nas su sve stranice gotove
+#    unaprijed, pa skine cijelu. Tako je 12.12.2026. prijeđen Vercelov
+#    paket CDN zahtjeva i stigla je doplata od 20 dolara mjesecno.
+#    Dovoljna je jedna nova poveznica bez nje da se to vrati, i to tiho.
+# 3. Testove koji ne diraju internet ni bazu.
 #
 # ŠTO NE PROVJERAVA
 # test_raspored.py, test_tablica.py, scraper_test.py i dijagnostika_*.py
@@ -62,6 +68,9 @@ jobs:
 
       - name: Pyflakes nad svim Python datotekama
         run: python -m pyflakes $(git ls-files '*.py')
+
+      - name: Poveznice ne skidaju stranice unaprijed
+        run: python alati/provjera_prefetch.py
 
       - name: Testovi koji ne diraju internet ni bazu
         run: |
