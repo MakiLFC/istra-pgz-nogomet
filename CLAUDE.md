@@ -9,6 +9,33 @@ Podaci: HNS Semafor (semafor.hns.family), scrapeani u Supabase.
 
 ---
 
+## ⏰ OTVORENA STAVKA: VRATITI UKLJUČENI CDN PAKET NA VERCELU
+
+DOK OVAJ ODJELJAK POSTOJI, PODSJETI ANDREJA NA NJEGA U PRVOJ PORUCI
+SVAKE SESIJE, ukratko, u dva retka. Postavljeno 22.12.2026. zato što
+podsjetnici e-poštom do njega ne stižu, a sesiju otvara gotovo svaki
+dan, pa ovo mjesto vidi sigurno.
+
+Što treba napraviti:
+
+```
+vercel.com, tim MakiLFC, Settings, Billing, Flat Rate CDN, Configure
+pogledaj je li kruzic uz "Included" postao aktivan
+ako jest, odaberi ga i potvrdi
+```
+
+Time doplata od 20 dolara mjesečno prestaje, od sljedećeg obračunskog
+ciklusa. Ako kružić još nije aktivan, uz njega piše "Recent CDN usage
+exceeds this capacity", pa treba pričekati koji dan.
+
+KAD ANDREJ KAŽE DA JE GOTOVO: obriši ovaj odjeljak iz `CLAUDE.md`,
+zatvori issue #199 na GitHubu i obriši
+`.github/workflows/podsjetnik_cdn.yml`. Tek tada podsjetnici prestaju.
+
+Pozadina stoji niže, u odjeljku o četvrtom ograničenju, CDN zahtjevima.
+
+---
+
 ## ⚠️ PRAVILA KOJA SE NE KRŠE
 
 **1. Nema oglašavanja ni monetizacije.**
