@@ -2139,6 +2139,35 @@ Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
 tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
 rekao da nisu slike, a kod je rekao tko ih onda traži.
 
+**UPOZORENJE JE POSTOJALO, ALI NIJE BILO DOSTAVLJENO.** Riješeno
+22.12.2026. Vercel je skok CDN zahtjeva primijetio sam, 12.12., i
+napravio upozorenje "CDN edge request volume spike". Andrej za njega
+nije znao dok ga nismo našli na stranici Alerts, pod "Other".
+
+Uzrok je bio jedan odjeljak: Settings, Alerts, monitor "Default Alert
+Rule", kartica Notifications, polje **Notification Severity**. Ondje je
+bio označen samo **High**, a izbor uključuje odabranu razinu i sve
+teže. Upozorenje o CDN-u je razine Medium, pa nikad nije ni krenulo.
+Sada je označen i Medium. Kanali su bili uredni i prije: pod "Your
+Notifications" stoje kvačice na Web i Email, a Vercelova e-pošta do
+Andreja stiže.
+
+Provjereno gumbom **Test Notification** na istom ekranu: probna poruka
+je stigla. To nije formalnost nego pravilo:
+
+KANAL ZA OBAVIJESTI NIJE POSTAVLJEN DOK PROBNA PORUKA NIJE STIGLA. Dva
+puta u prosincu 2026. je isto zakazalo: podsjetnici su se pokretali i
+issue je bio otvoren, ali poruka nije dolazila, a ovdje je upozorenje
+postojalo mjesec dana i nije bilo dostavljeno. Kad se postavlja bilo
+kakva obavijest, pošalje se proba i pita se je li stigla, prije nego se
+kaže da je gotovo.
+
+Zbog toga vlastiti monitor s pragom NIJE napravljen: ugrađeno
+upozorenje već postoji i proradilo je u pravom trenutku, falilo je samo
+dostavljanje. Ako potrošnja ikad počne rasti polako, a ne skokom, takav
+prag ima smisla dodati (Observability, Alerts, Blank Monitor), jer
+detektor skoka spori rast ne mora uhvatiti.
+
 **U CSS-u svi `@import` moraju biti prije `@import "tailwindcss"`.**
 Tailwind se razmota u stotine redaka i svaki `@import` iza njega ruši build.
 
