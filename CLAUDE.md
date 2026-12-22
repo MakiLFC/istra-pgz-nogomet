@@ -113,7 +113,8 @@ promijeni, mora stići pisanim putem od HNS-a.
   - `.github/workflows/termini.yml` (samo termini s rasporeda) svaki dan
     ujutro i poslijepodne; kad je koja utakmica premještena, otvori issue
     na GitHubu, pa o tome stigne e-pošta
-  - `.github/workflows/provjere.yml` (pyflakes i testovi koji ne diraju
+  - `.github/workflows/provjere.yml` (pyflakes, provjera da nijedna
+    poveznica nije ostala bez `prefetch={false}` i testovi koji ne diraju
     internet ni bazu) na svaki push i pull request
   - `.github/workflows/fotografija.yml` ("Fotografija za članak") samo
     ručno: skine fotografiju s njezine adrese, uspravi je, smanji, učita
@@ -228,6 +229,9 @@ alati/
                     treba vidjeti kako HNS nešto označava
   izrezi_sliku.py   rezanje fotografije na zadani omjer i sažimanje;
                     pokreće ga posao "Izreži sliku" na GitHubu
+  provjera_prefetch.py  padne ako je koja <Link> poveznica u app/ ili
+                    components/ ostala bez prefetch={false}; pokreće je
+                    posao "Provjere koda" na svaki push
 clanci/                 članci za posao "Članak u bazu", <slug>.txt
 scraper_supabase.py     glavni scraper
 natjecanja.json         referenca ID-jeva natjecanja po sezonama
@@ -2030,6 +2034,14 @@ Napravljeno 13.12.2026.: `prefetch={false}` na SVAKOJ poveznici u
 `app/` i `components/`, njih 35. Jedina posljedica je da se klik otvori
 djelić sekunde sporije. Napomena zašto je tako stoji u
 `PoveznicaIgraca.tsx` i `PoveznicaKluba.tsx`, da se ne vrati natrag.
+
+OD 22.12.2026. TO ČUVA PROVJERA. `alati/provjera_prefetch.py` prođe
+kroz `app/` i `components/`, nađe svaku otvorenu oznaku `<Link` (i onu
+razvučenu kroz više redaka) i padne ako joj fali `prefetch={false}`.
+Pokreće je posao "Provjere koda" na svaki push i pull request. Povod je
+Andrejevo pitanje kolike su šanse da se doplata ponovi: najveći rizik
+nije sezona nego jedna nova poveznica bez te oznake, jer se to ne vidi
+nigdje dok ne stigne račun. Prvi prolaz: 35 poveznica, sve ispravne.
 
 NAVIGACIJA I PODNOŽJE SU ISPRVA BILI IZUZETI, i to je bila greška.
 Mišljenje je bilo da je šest stalnih poveznica zanemarivo. Raščlamba po
