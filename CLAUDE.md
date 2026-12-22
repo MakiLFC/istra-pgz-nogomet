@@ -28,6 +28,13 @@ Time doplata od 20 dolara mjesečno prestaje, od sljedećeg obračunskog
 ciklusa. Ako kružić još nije aktivan, uz njega piše "Recent CDN usage
 exceeds this capacity", pa treba pričekati koji dan.
 
+STANJE 22.12.2026.: potrošnja u zadnjih 30 dana je 876 tisuća od
+milijun, dakle uvjet je ispunjen, a kružić je SVEJEDNO zaključan.
+Dakle Vercel ili ne gleda baš tu brojku ili je ne osvježava odmah. Ako
+ostane zaključan do kraja tjedna, piše se podršci i prilaže snimka
+ekrana Observability, CDN Requests, raspon "Last 30 days". Rok je
+18.01.2027., jer promjena vrijedi tek od sljedećeg ciklusa.
+
 KAD ANDREJ KAŽE DA JE GOTOVO: obriši ovaj odjeljak iz `CLAUDE.md`,
 zatvori issue #199 na GitHubu i obriši
 `.github/workflows/podsjetnik_cdn.yml`. Tek tada podsjetnici prestaju.
