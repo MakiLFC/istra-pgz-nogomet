@@ -2139,6 +2139,29 @@ Pouka je ista kao i dosad, i ovdje je opet potvrđena: brojka se nije
 tumačila napamet nego se gledalo što je čime. Prosjek po zahtjevu je
 rekao da nisu slike, a kod je rekao tko ih onda traži.
 
+**GRAF "USAGE COSTS" U SPEND MANAGEMENTU NOSI I PRETPLATU, PA ZAVARA.**
+22.12.2026. je ondje pisalo da je ovaj ciklus 5,87 dolara, a prošli u
+istoj točki 4,17, pa je izgledalo da potrošnja raste iako smo je upravo
+prepolovili. Nije rasla potrošnja nego pretplata: od 19.12. je uz Pro
+(20) došao i CDN paket (20), dakle 40 kroz 31 dan je 1,29 dnevno, puta
+četiri dana je 5,16, plus 0,71 mjerene potrošnje daje točno 5,87.
+
+Prava raščlamba stoji na stranici Usage (gumb View Usage), gdje je
+trošak razložen po resursima. Ondje se 22.12. vidjelo i ovo, četiri
+dana u ciklus:
+
+```
+CDN zahtjevi      43,57 tis.   oko 11 tisuca dnevno
+prijenos          977 MB
+ISR Writes        47,63 tis.   0,25 USD, najveca mjerena stavka
+mjereno ukupno    0,71 USD od 20 ukljucenog kredita
+racun             40 USD, i to su samo dvije pretplate
+```
+
+Dakle potrošnja je oko trećine uključenog paketa od milijun, a sve
+mjereno stane u kredit. Pouka je ista kao i dosad: kad brojka iznenadi,
+gleda se raščlamba, a ne graf koji zbraja više vrsta troška.
+
 **UPOZORENJE JE POSTOJALO, ALI NIJE BILO DOSTAVLJENO.** Riješeno
 22.12.2026. Vercel je skok CDN zahtjeva primijetio sam, 12.12., i
 napravio upozorenje "CDN edge request volume spike". Andrej za njega
