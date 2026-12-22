@@ -782,6 +782,16 @@ Otud dvije stvari:
   prije ispisa preuzima kod. Oba podsjetnika su 14.12.2026. pala upravo
   na tome, i to je bilo ponavljanje pouke s fotografijama: alat nije bio
   pokrenut od početka do kraja prije nego je predan.
+- PODSJETNIK SE PONAVLJA DOK SE NE POTVRDI, nikad jednom. 21.12.2026.
+  su se oba podsjetnika za CDN paket uredno pokrenula, Claudeov u 9
+  ujutro i GitHubov u 17:59 (cron je kasnio 9 i pol sati), i issue je
+  otvoren, a Andrej je poruku svejedno propustio. Jedna poruka koja se
+  propusti izgubljena je zauvijek. Zato se od 22.12.2026. posao
+  "Podsjetnik: CDN paket" javlja SVAKI DAN, i to kao novi komentar na
+  isti issue, pa se prijave ne množe. Gasi se tako da se ISSUE ZATVORI,
+  a sam prestaje nakon zadanog datuma. Isto pravilo vrijedi za svaki
+  budući podsjetnik: ponavljaj dok korisnik ne napravi ono što treba, i
+  neka gašenje bude jedan klik koji on ionako radi.
 - ZAKAZANO POKRETANJE NIJE OBEĆANJE. Kad nešto mora stići, ne oslanja se
   samo na cron: ili se postavi više termina, ili se posao pokrene ručno
   (Actions, pa Run workflow), ili se provjeri je li krenuo. Prazan popis
