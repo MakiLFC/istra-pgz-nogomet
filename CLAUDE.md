@@ -2771,6 +2771,18 @@ Nasljednici, odredišta i iznosi se NIKAD ne pogađaju; piše se samo ono
   branio boje kluba, uz zahvalu i poruku da su mu vrata kluba uvijek
   otvorena. Novi klub nije naveden. Kod nas stoji u zapisniku 11. kola
   (Ližnjan - Umag), s brojem 30, kao vratar.
+- DEAN MANOJLOVSKI POJAČAO MLADOST FAŽANU. Objava koju je Andrej poslao
+  27.12.2026.: klub je tijekom zimske stanke krenuo s osnaživanjem
+  kadra, a novo ime u svlačionici momčadi trenera Zorana Peruška je
+  iskusni 37-godišnji Manojlovski, rođen 24.03.1989. u Kotoru. Poznato
+  je lice na istarskim travnjacima, a dosad je nosio, između ostalih,
+  dresove Velog Vrha, Vodnjana i Muntića, kojem je bio i kapetan. U
+  prošloj sezoni za Muntić je upisao 25 prvenstvenih nastupa, svaki put
+  u početnih jedanaest, uz sedam pogodaka; ove jeseni je odigrao dvije
+  prvenstvene i jednu kup-utakmicu, ukupno 270 minuta. Peruško je još
+  tijekom prosinca isticao potrebu za povećanjem brojnosti kadra. U
+  našoj bazi Manojlovskog nema, jer Muntić nije u našim ligama, pa se
+  te brojke uzimaju iz objave, a ne iz baze.
 
 **ZIMSKA SERIJA KLUBOVA, OD 14.12.2026. DO 19.02.2027.** Andrejev plan od
 13.12.2026.: do proljeća jedan članak po klubu, klub i njegov pregled
