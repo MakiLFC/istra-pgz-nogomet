@@ -2784,6 +2784,28 @@ Nasljednici, odredišta i iznosi se NIKAD ne pogađaju; piše se samo ono
   našoj bazi Manojlovskog nema, jer Muntić nije u našim ligama, pa se
   te brojke uzimaju iz objave, a ne iz baze.
 
+**VIJESTI IZVAN BAZE, ZA ZIMSKE ČLANKE O 3. NL ZAPAD.** Isto pravilo kao
+za 4. NL gore: sve je od Andreja izričito, smije se napisati, ali objava
+se NE PREPISUJE DOSLOVNO, nego se preinači i uklopi u tekst. Svaka stavka
+se briše kad uđe u tekst.
+
+- ROBERT JANDREK IZ NAPRIJEDA (H) U LOKOMOTIVU (R). Objava koju je Andrej
+  poslao 28.12.2026., za budući članak o transferima, a i za jesen
+  Lokomotive (čet 7.01.). 31-godišnji ofenzivac s prvoligaškim iskustvom
+  prešao je u Lokomotivu dogovorom dvaju klubova, a objava kaže da je to
+  početak suradnje Naprijeda i Lokomotive. Ove jeseni za Naprijed 14
+  prvenstvenih nastupa i pet golova, prošle sezone 14 golova u 28
+  utakmica. Rođen 30.08.1995. u Sinju. Omladinski pogon: Junak (Sinj),
+  Omladinac Vranjic, Glavice, Hajduk i zagrebačka Lokomotiva, gdje je
+  odradio zadnju juniorsku sezonu. Nakon seniorske afirmacije u Junaku
+  vratio se u Hajduk: za drugu momčad 44 nastupa i 18 golova, za prvu
+  devet prvoligaških nastupa. Igrao je još za Dugopolje, Hrvace, Krško
+  (Slovenija), Ilzer SV (Austrija) i Posušje (prva liga BiH), a prije
+  dolaska na Hreljin u ljeto 2025. za Omiš, 18 prvenstvenih utakmica i
+  šest golova. Objava ističe brzinu, polivalentnost, iskustvo iz najviših
+  rangova triju država i dobru realizaciju. Brojke iz baze (nastupi i
+  golovi za Naprijed) provjeriti poslom "Igrači kluba" prije pisanja.
+
 **ZIMSKA SERIJA KLUBOVA, OD 14.12.2026. DO 19.02.2027.** Andrejev plan od
 13.12.2026.: do proljeća jedan članak po klubu, klub i njegov pregled
 polusezone, svih 49 klubova (16 iz 3. NL, 13 iz 4. NL, 14 iz 1. ŽNL i 6
