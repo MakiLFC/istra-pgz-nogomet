@@ -1997,6 +1997,16 @@ Pouka je ista kao i dosad: prvo se pogleda raščlamba, pa se mijenja ono
 što stvarno troši. Da se krenulo po prvoj sumnji, preselile bi se slike
 i riješio jedan posto problema.
 
+OSTAJEMO NA BESPLATNOM SUPABASE PLANU, Andrejeva odluka od 31.12.2026.
+Supabase je e-poštom nudio 75 dolara kredita, ali se on troši tek na
+Pro planu (25 dolara mjesečno), uz dodavanje kartice, i vrijedi 93
+dana. Odbijeno jer besplatni plan pokriva potrošnju (oko 2,4 GB od 5),
+jer se nakon isteka kredita počinje naplaćivati, i jer Pro plan
+prekoračenje NAPLAĆUJE, dok ga besplatni samo usporava. Dakle kartica
+na računu otvara trošak kojeg sada nema. Ne predlagati Pro plan
+Supabasea dok potrošnja stvarno ne stane na put, i tada reći i ovu
+cijenu.
+
 **Vercel ima i ČETVRTO ograničenje: CDN zahtjeve.** 12.12.2026. je
 stigla obavijest da je tim prešao paket Flat Rate CDN, pa od 19.12.
 prelazi na veći, koji stoji 20 dolara mjesečno više. Andrej je 13.12.
