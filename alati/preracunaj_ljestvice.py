@@ -243,9 +243,19 @@ def izracunaj_tablicu(utakmice, kazneni):
     redci.sort(key=lambda r: (-r["bodovi"], -r["gol_razlika"],
                               -r["golovi_dani"], r["klub"]))
 
+    # Klub s kaznenim bodovima piše se s dodatkom, npr. "NK Crikvenica
+    # (-3)", kao u službenoj tablici dok ju je scraper preuzimao. Bez toga
+    # čitatelj ne vidi zašto klub ima manje bodova nego što mu daju
+    # rezultati (Andrejev zahtjev, 28.12.2026.). Stranica dodatak već zna
+    # maknuti pri izradi adrese i spajanju s formom (kljucKluba u
+    # lib/slug.ts), a usporedba ovdje čisti zagradu na obje strane.
+    def ime_u_tablici(ime):
+        kazna = kazneni.get(ime, 0)
+        return f"{ime} ({kazna:+d})" if kazna else ime
+
     return [{
         "pozicija": str(n + 1),
-        "klub": r["klub"],
+        "klub": ime_u_tablici(r["klub"]),
         "odigrano": str(r["odigrano"]),
         "pobjede": str(r["pobjede"]),
         "remiji": str(r["remiji"]),

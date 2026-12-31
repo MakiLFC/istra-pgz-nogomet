@@ -77,18 +77,21 @@ def test_kazneni_bodovi():
     s_kaznom = p.izracunaj_tablicu([utakmica("A", "B", "1:0")], {"A": -3})
 
     assert {r["klub"]: r["bodovi"] for r in bez}["A"] == "3"
-    assert {r["klub"]: r["bodovi"] for r in s_kaznom}["A"] == "0"
+    assert {r["klub"]: r["bodovi"] for r in s_kaznom}["A (-3)"] == "0"
 
     # Uz kaznu su oba kluba na nuli, pa odlučuje gol razlika, a ona je i
     # dalje na strani pobjednika. Dakle A ostaje prvi.
-    assert s_kaznom[0]["klub"] == "A", s_kaznom
+    assert s_kaznom[0]["klub"] == "A (-3)", s_kaznom
 
     # Da kazna doista pomiče poredak, provjerava se na jačoj kazni.
     # A ima tri boda za pobjedu, pa ga tek kazna veca od toga spusta
     # ispod B, koji je na nuli.
     jaca = p.izracunaj_tablicu([utakmica("A", "B", "1:0")], {"A": -4})
-    assert {r["klub"]: r["bodovi"] for r in jaca}["A"] == "-1", jaca
+    assert {r["klub"]: r["bodovi"] for r in jaca}["A (-4)"] == "-1", jaca
     assert jaca[0]["klub"] == "B", jaca
+    # Klub s kaznom nosi je u imenu, kao u službenoj tablici, a ostali ne.
+    imena = {r["klub"] for r in s_kaznom}
+    assert imena == {"A (-3)", "B"}, imena
     print("OK: kazneni bodovi se oduzimaju i mijenjaju poredak")
 
 
@@ -178,8 +181,8 @@ def test_registrirani_rezultat_ulazi_u_tablicu():
     assert len(izbaceni) == 1 and "registrirano 0:3" in izbaceni[0], izbaceni
     tablica = {r["klub"]: r for r in p.izracunaj_tablicu(ostaju, {"A": -1})}
     assert tablica["B"]["bodovi"] == "3" and tablica["B"]["pobjede"] == "1"
-    assert tablica["A"]["bodovi"] == "-1" and tablica["A"]["porazi"] == "1"
-    assert tablica["A"]["odigrano"] == "1"
+    assert tablica["A (-1)"]["bodovi"] == "-1" and tablica["A (-1)"]["porazi"] == "1"
+    assert tablica["A (-1)"]["odigrano"] == "1"
     # Rezultat u bazi se ne dira, samo kopija za tablicu.
     assert utakmice[0]["rezultat"] == "1:1"
     print("OK: registrirani rezultat ulazi u tablicu umjesto onog s terena")

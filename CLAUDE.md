@@ -1997,6 +1997,16 @@ Pouka je ista kao i dosad: prvo se pogleda raščlamba, pa se mijenja ono
 što stvarno troši. Da se krenulo po prvoj sumnji, preselile bi se slike
 i riješio jedan posto problema.
 
+OSTAJEMO NA BESPLATNOM SUPABASE PLANU, Andrejeva odluka od 31.12.2026.
+Supabase je e-poštom nudio 75 dolara kredita, ali se on troši tek na
+Pro planu (25 dolara mjesečno), uz dodavanje kartice, i vrijedi 93
+dana. Odbijeno jer besplatni plan pokriva potrošnju (oko 2,4 GB od 5),
+jer se nakon isteka kredita počinje naplaćivati, i jer Pro plan
+prekoračenje NAPLAĆUJE, dok ga besplatni samo usporava. Dakle kartica
+na računu otvara trošak kojeg sada nema. Ne predlagati Pro plan
+Supabasea dok potrošnja stvarno ne stane na put, i tada reći i ovu
+cijenu.
+
 **Vercel ima i ČETVRTO ograničenje: CDN zahtjeve.** 12.12.2026. je
 stigla obavijest da je tim prešao paket Flat Rate CDN, pa od 19.12.
 prelazi na veći, koji stoji 20 dolara mjesečno više. Andrej je 13.12.
@@ -2771,6 +2781,40 @@ Nasljednici, odredišta i iznosi se NIKAD ne pogađaju; piše se samo ono
   branio boje kluba, uz zahvalu i poruku da su mu vrata kluba uvijek
   otvorena. Novi klub nije naveden. Kod nas stoji u zapisniku 11. kola
   (Ližnjan - Umag), s brojem 30, kao vratar.
+- DEAN MANOJLOVSKI POJAČAO MLADOST FAŽANU. Objava koju je Andrej poslao
+  27.12.2026.: klub je tijekom zimske stanke krenuo s osnaživanjem
+  kadra, a novo ime u svlačionici momčadi trenera Zorana Peruška je
+  iskusni 37-godišnji Manojlovski, rođen 24.03.1989. u Kotoru. Poznato
+  je lice na istarskim travnjacima, a dosad je nosio, između ostalih,
+  dresove Velog Vrha, Vodnjana i Muntića, kojem je bio i kapetan. U
+  prošloj sezoni za Muntić je upisao 25 prvenstvenih nastupa, svaki put
+  u početnih jedanaest, uz sedam pogodaka; ove jeseni je odigrao dvije
+  prvenstvene i jednu kup-utakmicu, ukupno 270 minuta. Peruško je još
+  tijekom prosinca isticao potrebu za povećanjem brojnosti kadra. U
+  našoj bazi Manojlovskog nema, jer Muntić nije u našim ligama, pa se
+  te brojke uzimaju iz objave, a ne iz baze.
+
+**VIJESTI IZVAN BAZE, ZA ZIMSKE ČLANKE O 3. NL ZAPAD.** Isto pravilo kao
+za 4. NL gore: sve je od Andreja izričito, smije se napisati, ali objava
+se NE PREPISUJE DOSLOVNO, nego se preinači i uklopi u tekst. Svaka stavka
+se briše kad uđe u tekst.
+
+- ROBERT JANDREK IZ NAPRIJEDA (H) U LOKOMOTIVU (R). Objava koju je Andrej
+  poslao 28.12.2026., za budući članak o transferima, a i za jesen
+  Lokomotive (čet 7.01.). 31-godišnji ofenzivac s prvoligaškim iskustvom
+  prešao je u Lokomotivu dogovorom dvaju klubova, a objava kaže da je to
+  početak suradnje Naprijeda i Lokomotive. Ove jeseni za Naprijed 14
+  prvenstvenih nastupa i pet golova, prošle sezone 14 golova u 28
+  utakmica. Rođen 30.08.1995. u Sinju. Omladinski pogon: Junak (Sinj),
+  Omladinac Vranjic, Glavice, Hajduk i zagrebačka Lokomotiva, gdje je
+  odradio zadnju juniorsku sezonu. Nakon seniorske afirmacije u Junaku
+  vratio se u Hajduk: za drugu momčad 44 nastupa i 18 golova, za prvu
+  devet prvoligaških nastupa. Igrao je još za Dugopolje, Hrvace, Krško
+  (Slovenija), Ilzer SV (Austrija) i Posušje (prva liga BiH), a prije
+  dolaska na Hreljin u ljeto 2025. za Omiš, 18 prvenstvenih utakmica i
+  šest golova. Objava ističe brzinu, polivalentnost, iskustvo iz najviših
+  rangova triju država i dobru realizaciju. Brojke iz baze (nastupi i
+  golovi za Naprijed) provjeriti poslom "Igrači kluba" prije pisanja.
 
 **ZIMSKA SERIJA KLUBOVA, OD 14.12.2026. DO 19.02.2027.** Andrejev plan od
 13.12.2026.: do proljeća jedan članak po klubu, klub i njegov pregled
