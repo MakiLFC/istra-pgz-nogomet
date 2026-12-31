@@ -2207,9 +2207,17 @@ ciklus. Razliku od oko 460 tisuća ni on nije znao objasniti.
 PREVIEWI NISU RAZLIKA, provjereno istog dana: filtar na ekranu
 Observabilityja prebačen je s "Production" na "All Environments", uz
 isti raspon od 30 dana, i brojka je ostala 876 tisuća, u znak za znak.
-Isti omjer vidi se i na kraćem rasponu (2,9 tisuća u 12 sati prema
-oko 11 tisuća dnevno po obračunu), dakle Observability dosljedno
-pokazuje oko dvije trećine, što izgleda kao uzorkovanje.
+Isti omjer vidio se i na kraćem rasponu (2,9 tisuća u 12 sati prema
+oko 11 tisuća dnevno po obračunu), pa je zaključeno da Observability
+dosljedno pokazuje oko dvije trećine, vjerojatno zbog uzorkovanja.
+
+TAJ ZAKLJUČAK NE STOJI, provjereno 31.12.2026. Za prozor 1. do 31.12.
+agent je iz Observabilityja pročitao 734.793, a iz obračuna 734.956,
+dakle gotovo isto. Razlika od 22.12. (876 tisuća prema 1.340.280)
+ostaje neobjašnjena i ne tumači se kao uzorkovanje. Ostaje samo ono
+što je sigurno: za odluku o paketu mjerodavna je obračunska brojka, a
+čita je agent. Pouka: objašnjenje koje se poklopi na dva mjerenja nije
+dokazano, nego samo nije oboreno.
 
 Prijenos pritom nije ni blizu granice: 11,6 GB u 30 dana od 1 TB.
 Zaključava samo broj zahtjeva.
