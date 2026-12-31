@@ -28,14 +28,22 @@ Time doplata od 20 dolara mjesečno prestaje, od sljedećeg obračunskog
 ciklusa. Ako kružić još nije aktivan, uz njega piše "Recent CDN usage
 exceeds this capacity", pa treba pričekati koji dan.
 
-STANJE 22.12.2026.: kružić je zaključan s pravom. Vercelov agent je
-na upit pogledao obračunske podatke i rekao da je u zadnjih 30 dana,
-do 22.12., bilo 1.340.280 CDN zahtjeva, dakle IZNAD milijuna.
-Observability za isti raspon pokazuje 876 tisuća, ali ta brojka nije
-ona po kojoj se kružić otključava. Po računici ispod brojka pada ispod
-milijuna oko 29.12., pa se od tada svaki dan proba Configure. Rok je
-18.01.2027., jer promjena vrijedi tek od sljedećeg ciklusa, pa ima
-tri tjedna zalihe.
+STANJE 31.12.2026.: UVJET JE ISPUNJEN, A KRUŽIĆ JE I DALJE SIV.
+Vercelov agent je pročitao obračunske podatke: 734.956 zahtjeva u
+zadnjih 30 dana (prozor 1. do 31.12., svi projekti tima), dakle
+265.044 ISPOD milijuna, a 22.12. ih je bilo 1.340.280. Pad je 605.324
+u devet dana, oko 67 tisuća dnevno. Prijenos je oko 11,6 GB od 1 TB.
+Sam agent kaže da u dokumentaciji ne piše kada se provjera podobnosti
+osvježava. Zato je istog dana poslana poruka podršci s tim brojkama,
+uz molbu da osvježe provjeru ili sami prebace paket.
+
+DVIJE PROCJENE DATUMA OTKLJUČAVANJA BILE SU KRIVE (22. do 24.12., pa
+29.12.). Treća se ne radi: umjesto nje se pita agent za obračunsku
+brojku, jer je ona jedina mjerodavna. Zadnji skupi dan je 13.12. i
+ispada iz prozora 12.01.2027., pa od tada prozor nosi samo dane s oko
+11 tisuća zahtjeva, što je oko 330 tisuća. Dakle zaključano ne može
+ostati. Rok je 18.01.2027., a najgori ishod je jedan ciklus više, uz
+paket koji onda vrijedi od 19.02.
 
 KAD ANDREJ KAŽE DA JE GOTOVO: obriši ovaj odjeljak iz `CLAUDE.md`,
 zatvori issue #199 na GitHubu i obriši
