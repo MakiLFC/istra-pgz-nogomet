@@ -9,50 +9,6 @@ Podaci: HNS Semafor (semafor.hns.family), scrapeani u Supabase.
 
 ---
 
-## ⏰ OTVORENA STAVKA: VRATITI UKLJUČENI CDN PAKET NA VERCELU
-
-DOK OVAJ ODJELJAK POSTOJI, PODSJETI ANDREJA NA NJEGA U PRVOJ PORUCI
-SVAKE SESIJE, ukratko, u dva retka. Postavljeno 22.12.2026. zato što
-podsjetnici e-poštom do njega ne stižu, a sesiju otvara gotovo svaki
-dan, pa ovo mjesto vidi sigurno.
-
-Što treba napraviti:
-
-```
-vercel.com, tim MakiLFC, Settings, Billing, Flat Rate CDN, Configure
-pogledaj je li kruzic uz "Included" postao aktivan
-ako jest, odaberi ga i potvrdi
-```
-
-Time doplata od 20 dolara mjesečno prestaje, od sljedećeg obračunskog
-ciklusa. Ako kružić još nije aktivan, uz njega piše "Recent CDN usage
-exceeds this capacity", pa treba pričekati koji dan.
-
-STANJE 31.12.2026.: UVJET JE ISPUNJEN, A KRUŽIĆ JE I DALJE SIV.
-Vercelov agent je pročitao obračunske podatke: 734.956 zahtjeva u
-zadnjih 30 dana (prozor 1. do 31.12., svi projekti tima), dakle
-265.044 ISPOD milijuna, a 22.12. ih je bilo 1.340.280. Pad je 605.324
-u devet dana, oko 67 tisuća dnevno. Prijenos je oko 11,6 GB od 1 TB.
-Sam agent kaže da u dokumentaciji ne piše kada se provjera podobnosti
-osvježava. Zato je istog dana poslana poruka podršci s tim brojkama,
-uz molbu da osvježe provjeru ili sami prebace paket.
-
-DVIJE PROCJENE DATUMA OTKLJUČAVANJA BILE SU KRIVE (22. do 24.12., pa
-29.12.). Treća se ne radi: umjesto nje se pita agent za obračunsku
-brojku, jer je ona jedina mjerodavna. Zadnji skupi dan je 13.12. i
-ispada iz prozora 12.01.2027., pa od tada prozor nosi samo dane s oko
-11 tisuća zahtjeva, što je oko 330 tisuća. Dakle zaključano ne može
-ostati. Rok je 18.01.2027., a najgori ishod je jedan ciklus više, uz
-paket koji onda vrijedi od 19.02.
-
-KAD ANDREJ KAŽE DA JE GOTOVO: obriši ovaj odjeljak iz `CLAUDE.md`,
-zatvori issue #199 na GitHubu i obriši
-`.github/workflows/podsjetnik_cdn.yml`. Tek tada podsjetnici prestaju.
-
-Pozadina stoji niže, u odjeljku o četvrtom ograničenju, CDN zahtjevima.
-
----
-
 ## ⚠️ PRAVILA KOJA SE NE KRŠE
 
 **1. Nema oglašavanja ni monetizacije.**
@@ -2227,6 +2183,34 @@ prefetcha, ali NIJE mjerilo po kojem Vercel odlučuje. Kad se čeka da
 se nešto otključa ili da potrošnja padne ispod praga, pita se agent
 za obračunsku brojku, jer je ona mjerodavna i nije vidljiva u
 sučelju.
+
+**RIJEŠENO 02.01.2027.** Kružić se otključao sam, negdje između 31.12. i
+02.01., Andrej je odabrao uključeni paket i nadolazeći račun sada
+pokazuje "Flat Rate CDN 1M, 1, 0,00" uz Pro od 20, dakle ukupno 20
+dolara umjesto 40. Potrošnja je tada bila 171.660 zahtjeva u ciklusu,
+dakle šestina milijuna, a sve mjereno (3,14 dolara) pokrio je uključeni
+kredit. Ukupna šteta je jedan ciklus doplate, 19.12. do 19.01.
+
+Put do toga, da se zna što je radilo a što nije:
+
+```
+13.12.  prefetch ugasen, zahtjevi s 40 na 11 tisuca dnevno
+22.12.  obracun 1.340.280, kruzic zakljucan s pravom
+31.12.    obracun 734.956, uvjet ispunjen, kruzic i dalje siv
+31.12.  prijava podrsci (Billing, Upgrade/Downgrade, Severity 3)
+02.01.  kruzic otkljucan, paket odabran
+```
+
+DVIJE PROCJENE DATUMA BILE SU KRIVE (22. do 24.12. i 29.12.), a
+tvrdnja da zaključano ne može ostati iza 12.01. bila je točna. Razlika
+nije u sreći nego u vrsti tvrdnje: prve dvije su bile pogađanje kada
+će se nešto dogoditi, a treća gornja granica izvedena iz toga kada
+zadnji skupi dan ispada iz prozora od trideset dana. Pouka: kad se
+čeka tuđi sustav, ne pogađa se datum nego se izvede granica, a stanje
+se mjeri brojkom koju taj sustav stvarno gleda.
+
+Nije poznato je li prijava podršci išta ubrzala, i to se ne tvrdi.
+Podrška se do otključavanja nije javila.
 
 **UPOZORENJE JE POSTOJALO, ALI NIJE BILO DOSTAVLJENO.** Riješeno
 22.12.2026. Vercel je skok CDN zahtjeva primijetio sam, 12.12., i
